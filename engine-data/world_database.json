@@ -1,0 +1,4068 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-14T16:36:58.703Z",
+    "version": "1.0.0",
+    "counts": {
+      "metals": 28,
+      "weapons": 23,
+      "cores": 12,
+      "gear": 22,
+      "organicMaterials": 3,
+      "enchantmentsAndCatalysts": 3,
+      "legendaryNpcs": 7,
+      "total": 98
+    },
+    "warnings": {
+      "validationCount": 0,
+      "brokenWikilinkCount": 0
+    }
+  },
+  "metals": [
+    {
+      "id": "fulgurite-gold",
+      "title": "Fulgurite-Gold",
+      "filePath": "01-Metals/Abyssal-and-Wonders/Fulgurite-Gold.md",
+      "metal_name": "Fulgurite-Gold",
+      "origin": "Abyssal-and-Wonders",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "forging_level": 83,
+      "mana_conductivity": "EX+",
+      "primary_affinity": "Lightning",
+      "secondary_affinity": "Aether",
+      "base_stats": {
+        "weight": 54,
+        "durability": 36,
+        "hardness": 42,
+        "volatility": 66
+      },
+      "mining_location": "Inti The Glass Spire (Kepulauan Kaca-Garam)",
+      "mining_hazard": "Ekstrem — Sambaran petir tiap 3 detik, kaca fulgurit setajam silet, & muatan plasma konstan",
+      "base_value": "420 Aether Token / Filigree Ingot (atau Barter Tier 3)",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "abyssal-and-wonders",
+        "mythos",
+        "lightning",
+        "ex-plus-conductivity",
+        "inlay-only"
+      ],
+      "wikilinks": [
+        "07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah",
+        "Fulgurite-Gold",
+        "Sistem Kompleksitas Metalurgi",
+        "Gold",
+        "Wiki Rune & Ukiran",
+        "Copper",
+        "Orichalcum",
+        "Starlight Steel",
+        "Aetherium Shard",
+        "Voidsteel",
+        "Dark Iron",
+        "Iron",
+        "Pelagium",
+        "Adamantite",
+        "Dimensional Containment Tongs",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Emas berkaca bening keemasan berurat kilat hidup yang hanya lahir di jantung The Glass Spire di Kepulauan Kaca-Garam (07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah). Memegang rekor Mana Conductivity EX+ tertinggi di seluruh Khor-Vael, Fulgurite-Gold adalah raja mutlak bagi Inlay, Conduit, dan Rune Frame—namun terlalu rapuh untuk menjadi bilah senjata utama."
+    },
+    {
+      "id": "pelagium",
+      "title": "Pelagium",
+      "filePath": "01-Metals/Abyssal-and-Wonders/Pelagium.md",
+      "metal_name": "Pelagium",
+      "origin": "Abyssal-and-Wonders",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T5",
+      "forging_level": 91,
+      "mana_conductivity": "EX",
+      "primary_affinity": "Storm",
+      "secondary_affinity": "Fluid",
+      "base_stats": {
+        "weight": 26,
+        "durability": 88,
+        "hardness": 84,
+        "volatility": 82
+      },
+      "mining_location": "Mata Badai The Uncharted Shroud (Samudra Tak Terjamah)",
+      "mining_hazard": "Katastrofik — Topan abadi, hujan korosif, kabut buta persepsi, & Primordial Leviathans",
+      "base_value": "Barter Relik Mythos / Kontrak Ekspedisi Uncharted Shroud",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "abyssal-and-wonders",
+        "mythos",
+        "storm",
+        "fluid",
+        "t5"
+      ],
+      "wikilinks": [
+        "07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah",
+        "Sistem Kompleksitas Metalurgi",
+        "Pelagium",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Thalassite",
+        "Nebulite",
+        "Starlight Steel",
+        "Aetherium Shard",
+        "Magmaite",
+        "Adamantite",
+        "Tungsten",
+        "Fulgurite-Gold",
+        "Dimensional Containment Tongs",
+        "Iridium",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Primordial Weapons - The Unforged",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam cair perak-biru badai yang mengembun di pusat mata topan abadi The Uncharted Shroud (07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah). Permukaannya terus beriak seperti arus air berkecepatan supersonik—menebas zirah bukan dengan kekerasan batu, melainkan dengan irisan fluida tak terbendung (Liquid Severance)."
+    },
+    {
+      "id": "thalassite",
+      "title": "Thalassite",
+      "filePath": "01-Metals/Abyssal-and-Wonders/Thalassite.md",
+      "metal_name": "Thalassite",
+      "origin": "Abyssal-and-Wonders",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "forging_level": 76,
+      "mana_conductivity": "A",
+      "primary_affinity": "Water",
+      "secondary_affinity": "Pressure",
+      "base_stats": {
+        "weight": 82,
+        "durability": 92,
+        "hardness": 86,
+        "volatility": 48
+      },
+      "mining_location": "The Abyssal Forge-Trench (Palung Hidrotermal Samudra)",
+      "mining_hazard": "Ekstrem — Tekanan jutaan ton air laut, ventilasi super-panas, & ancaman Leviathan laut dalam",
+      "base_value": "Barter Relik Legendary / Kontrak Ekspedisi Laut Dalam",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "abyssal-and-wonders",
+        "legendary",
+        "water",
+        "pressure"
+      ],
+      "wikilinks": [
+        "07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah",
+        "Thalassite",
+        "Sistem Kompleksitas Metalurgi",
+        "Magmaite",
+        "Solarite",
+        "Iridium",
+        "Froststeel",
+        "Orichalcum",
+        "Pelagium",
+        "Calamity-Diver Suit",
+        "Rune-Tipped Adamantite Drill",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam biru-palung pekat berurat hijau bioluminesens yang terkristalisasi di sekitar cerobong hidrotermal The Abyssal Forge-Trench (07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah). Dibentuk oleh tekanan jutaan ton air samudra, Thalassite memadatkan energi arus laut dalam menjadi hantaman penghancur Crushing Tide."
+    },
+    {
+      "id": "chronosteel",
+      "title": "Chronosteel",
+      "filePath": "01-Metals/Extraterrestrial/Chronosteel.md",
+      "metal_name": "Chronosteel",
+      "origin": "Extraterrestrial",
+      "rarity_tier": "Godly",
+      "thermal_tier": "T5",
+      "forging_level": 97,
+      "mana_conductivity": "EX",
+      "primary_affinity": "Time",
+      "secondary_affinity": "Space",
+      "base_stats": {
+        "weight": 45,
+        "durability": 95,
+        "hardness": 90,
+        "volatility": 92
+      },
+      "mining_location": "Horison Celah Dimensi Waktu (Chrono-Rift Singularity)",
+      "mining_hazard": "Singularity — Distorsi penuaan/pembekuan waktu & penolakan paradoks World Lock",
+      "base_value": "Tak Ternilai — Eksklusif Kontrak Dunia / Barter 1-of-1 (Hukum Tunggal)",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "extraterrestrial",
+        "godly",
+        "conceptual",
+        "1-of-1"
+      ],
+      "wikilinks": [
+        "Chronosteel",
+        "Konsep Game Engine",
+        "Sistem Kompleksitas Metalurgi",
+        "Aetherium Shard",
+        "Nebulite",
+        "Primordial Ore",
+        "Adamantite",
+        "Calamity Ore",
+        "Voidsteel",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Artefak murni yang ditempa dari Chronosteel tunduk pada Hukum Tunggal (1-of-1) sebagaimana ditetapkan dalam Konsep Game Engine. Hanya 1 (satu) eksemplar aktif dari artefak temporal tertentu yang boleh eksis di seluruh dunia pada satu waktu!"
+    },
+    {
+      "id": "lunar-silver",
+      "title": "Lunar Silver",
+      "filePath": "01-Metals/Extraterrestrial/Lunar Silver.md",
+      "metal_name": "Lunar Silver",
+      "origin": "Extraterrestrial",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "forging_level": 73,
+      "mana_conductivity": "S",
+      "primary_affinity": "Lunar",
+      "secondary_affinity": "Frost",
+      "base_stats": {
+        "weight": 34,
+        "durability": 78,
+        "hardness": 76,
+        "volatility": 34
+      },
+      "mining_location": "Pecahan Kawah Bulan & Altar Pasang-Surut Astral",
+      "mining_hazard": "Ekstrem — Ilusi persepsi & bayangan hidup; wajib panen saat malam purnama",
+      "base_value": "Barter Artefak Legendary / Renown Astral Tier IV",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "extraterrestrial",
+        "legendary",
+        "lunar"
+      ],
+      "wikilinks": [
+        "Lunar Silver",
+        "Sistem Kompleksitas Metalurgi",
+        "Silver",
+        "Froststeel",
+        "Starlight Steel",
+        "Primordial Ore",
+        "Solarite",
+        "Bloodstone Iron",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Perak selestial berkilau pucat kebiruan yang ditambang dari kawah sisi gelap satelit alami atau pecahan bulan kuno. Lunar Silver menyalurkan energi pasang-surut rembulan yang dingin, menjadikannya logam terunggul untuk refleksi mantra, pertahanan ilusi, dan senjata malam hari."
+    },
+    {
+      "id": "nebulite",
+      "title": "Nebulite",
+      "filePath": "01-Metals/Extraterrestrial/Nebulite.md",
+      "metal_name": "Nebulite",
+      "origin": "Extraterrestrial",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "forging_level": 86,
+      "mana_conductivity": "EX",
+      "primary_affinity": "Nebula",
+      "secondary_affinity": "Space",
+      "base_stats": {
+        "weight": 12,
+        "durability": 74,
+        "hardness": 70,
+        "volatility": 76
+      },
+      "mining_location": "Awan Nebula Kondensasi & Puncak Badai Ruang Angkasa",
+      "mining_hazard": "Katastrofik — Logam semi-cair mudah menguap bila tanpa Magnetic Containment Vessel",
+      "base_value": "Barter Relik Mythos / Renown Archmage Council",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "extraterrestrial",
+        "mythos",
+        "nebula",
+        "adaptive"
+      ],
+      "wikilinks": [
+        "Sistem Kompleksitas Metalurgi",
+        "Wiki Logam - Master Index",
+        "Nebulite",
+        "Aetherium Shard",
+        "Starlight Steel",
+        "Chronosteel",
+        "Adamantite",
+        "Neutronium",
+        "Iridium",
+        "Meteoric Iron",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Iron",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam kosmik semi-gas berwarna ungu-magenta dan emas bintang yang terkondensasi dari awan nebula pembentuk bintang. Permukaannya terus mengalir pelan bagai kabut cair yang memadat hanya ketika menerima kehendak atau aliran mana pemakainya."
+    },
+    {
+      "id": "neutronium",
+      "title": "Neutronium",
+      "filePath": "01-Metals/Extraterrestrial/Neutronium.md",
+      "metal_name": "Neutronium",
+      "origin": "Extraterrestrial",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T5",
+      "forging_level": 93,
+      "mana_conductivity": "D",
+      "primary_affinity": "Gravity",
+      "secondary_affinity": "Space",
+      "base_stats": {
+        "weight": 100,
+        "durability": 99,
+        "hardness": 100,
+        "volatility": 72
+      },
+      "mining_location": "Sisa Keruntuhan Inti Bintang Neutron (Deep-Space Anomaly)",
+      "mining_hazard": "Katastrofik — Gravitasi penghancur mutlak; mustahil dipanen tanpa Gravity-Rig & izin ekspedisi",
+      "base_value": "Barter Relik Mythos / Kontrak Ekspedisi Kosmik",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "extraterrestrial",
+        "mythos",
+        "gravity",
+        "t5"
+      ],
+      "wikilinks": [
+        "Neutronium",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi",
+        "Iridium",
+        "Adamantite",
+        "Tungsten",
+        "Titanium",
+        "Nebulite",
+        "Aetherium Shard",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Konsep Game Engine"
+      ],
+      "summary": "Materi degenerasi padat yang lahir dari inti bintang neutron yang runtuh. Hanya secuil serpihan Neutronium memiliki massa setara gunung kecil bila tidak diredam dengan medan gravitasi. Dalam Wiki Logam - Master Index, ia memegang rekor absolut Weight 100 dan Hardness 100."
+    },
+    {
+      "id": "primordial-ore",
+      "title": "Primordial Ore",
+      "filePath": "01-Metals/Extraterrestrial/Primordial Ore.md",
+      "metal_name": "Primordial Ore",
+      "origin": "Extraterrestrial",
+      "rarity_tier": "Cosmic",
+      "thermal_tier": "T5",
+      "forging_level": 100,
+      "mana_conductivity": "EX",
+      "primary_affinity": "Creation",
+      "secondary_affinity": "Aether",
+      "base_stats": {
+        "weight": 50,
+        "durability": 100,
+        "hardness": 98,
+        "volatility": 95
+      },
+      "mining_location": "Titik Fajar Penciptaan (Cosmic Genesis Singularity)",
+      "mining_hazard": "Singularity Mutlak — Memicu World Event, anomali realitas, & ancaman entitas Cosmic",
+      "base_value": "Tak Ternilai — Hanya Melalui Ekspedisi Dunia / Barter Singularity 1-of-1",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "extraterrestrial",
+        "cosmic",
+        "conceptual",
+        "1-of-1"
+      ],
+      "wikilinks": [
+        "Primordial Ore",
+        "Konsep Game Engine",
+        "Sistem Kompleksitas Metalurgi",
+        "Solarite",
+        "Lunar Silver",
+        "Magmaite",
+        "Froststeel",
+        "Chronosteel",
+        "Calamity Ore",
+        "Voidsteel",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Primordial Ore adalah puncak absolut hierarki material dalam Blacksmith & Crafting Game Engine. Setiap artefak murni berbahan Primordial Ore terikat Hukum Tunggal (1-of-1) Mutlak: hanya satu eksistensi aktif yang dapat berada di dunia pada satu waktu, dan penciptaannya langsung diumumkan pada World Singularity Registry."
+    },
+    {
+      "id": "solarite",
+      "title": "Solarite",
+      "filePath": "01-Metals/Extraterrestrial/Solarite.md",
+      "metal_name": "Solarite",
+      "origin": "Extraterrestrial",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "forging_level": 79,
+      "mana_conductivity": "S",
+      "primary_affinity": "Solar",
+      "secondary_affinity": "Fire",
+      "base_stats": {
+        "weight": 64,
+        "durability": 86,
+        "hardness": 84,
+        "volatility": 56
+      },
+      "mining_location": "Titik Jatuhan Semburan Korona Matahari (Solar Flare Crater)",
+      "mining_hazard": "Ekstrem — Panas plasma membakar & kebutaan radiasi; wajib pelindung obsidian & penahan T4",
+      "base_value": "Barter Artefak Legendary / Kontrak Ordo Surya",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "extraterrestrial",
+        "legendary",
+        "solar"
+      ],
+      "wikilinks": [
+        "Solarite",
+        "Sistem Kompleksitas Metalurgi",
+        "Gold",
+        "Orichalcum",
+        "Magmaite",
+        "Primordial Ore",
+        "Lunar Silver",
+        "Froststeel",
+        "Voidsteel",
+        "Bloodstone Iron",
+        "Calamity Ore",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Iridium",
+        "Tungsten",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam emas-putih berpijar menyilaukan yang terkondensasi dari semburan korona bintang muda. Solarite memancarkan panas fusi mikro yang membakar segala bentuk kutukan dan kegelapan, menjadikannya lambang keagungan para Solar Paladin dan pemburu Abyss."
+    },
+    {
+      "id": "voidsteel",
+      "title": "Voidsteel",
+      "filePath": "01-Metals/Extraterrestrial/Voidsteel.md",
+      "metal_name": "Voidsteel",
+      "origin": "Extraterrestrial",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T5",
+      "forging_level": 95,
+      "mana_conductivity": "EX",
+      "primary_affinity": "Void",
+      "secondary_affinity": "Entropy",
+      "base_stats": {
+        "weight": 30,
+        "durability": 90,
+        "hardness": 92,
+        "volatility": 88
+      },
+      "mining_location": "Celah Kehampaan Antar-Galaksi (Intergalactic Abyss Rift)",
+      "mining_hazard": "Katastrofik — Suhu Absolute Zero & penghapusan seluruh sihir pelindung penambang",
+      "base_value": "Barter Artefak Terlarang / Kontrak Rahasia Dewan Sunyi",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "extraterrestrial",
+        "mythos",
+        "void",
+        "anti-magic"
+      ],
+      "wikilinks": [
+        "Voidsteel",
+        "Sistem Kompleksitas Metalurgi",
+        "Dark Iron",
+        "Calamity Ore",
+        "Solarite",
+        "Gold",
+        "Aetherium Shard",
+        "Orichalcum",
+        "Starlight Steel",
+        "Copper",
+        "Meteoric Iron",
+        "Chronosteel",
+        "Primordial Ore",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Baja hitam pekat tanpa pantulan yang lahir dari ruang hampa antar-galaksi (Intergalactic Abyss). Voidsteel tidak ditempa oleh panas biasa, melainkan oleh kondisi Absolute Zero (-273°C) dan paradoks hampa. Setiap sentuhannya melahap cahaya, sihir, dan buff di jalurnya."
+    },
+    {
+      "id": "aetherium-shard",
+      "title": "Aetherium Shard",
+      "filePath": "01-Metals/Meteoric/Aetherium Shard.md",
+      "metal_name": "Aetherium Shard",
+      "origin": "Meteoric",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "forging_level": 81,
+      "mana_conductivity": "EX",
+      "primary_affinity": "Aether",
+      "secondary_affinity": "Space",
+      "base_stats": {
+        "weight": 18,
+        "durability": 60,
+        "hardness": 64,
+        "volatility": 68
+      },
+      "mining_location": "Zona Jatuhan Komet Celah Dimensi (Rift Fall Zone)",
+      "mining_hazard": "Ekstrem — Anomali hilangnya gravitasi, badai mana murni, & wadah segel anti-ledakan wajib",
+      "base_value": "350 Aether Token / Shard",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "meteoric",
+        "legendary",
+        "aether",
+        "ex-conductivity"
+      ],
+      "wikilinks": [
+        "Aetherium Shard",
+        "Sistem Kompleksitas Metalurgi",
+        "Nebulite",
+        "Chronosteel",
+        "Mythril",
+        "Iron",
+        "Iridium",
+        "Voidsteel",
+        "Neutronium",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Pecahan logam-kristal berkilau cyan tembus pandang yang melayang tipis beberapa milimeter di atas landasan tempa. Sebagai material Meteoric pertama dengan Mana Conductivity EX, Aetherium Shard berfungsi bagai baterai mana dimensi tinggi yang sanggup menampung Conceptual Enchantment."
+    },
+    {
+      "id": "calamity-ore",
+      "title": "Calamity Ore",
+      "filePath": "01-Metals/Meteoric/Calamity Ore.md",
+      "metal_name": "Calamity Ore",
+      "origin": "Meteoric",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "forging_level": 89,
+      "mana_conductivity": "S",
+      "primary_affinity": "Calamity",
+      "secondary_affinity": "Entropy",
+      "base_stats": {
+        "weight": 76,
+        "durability": 82,
+        "hardness": 88,
+        "volatility": 84
+      },
+      "mining_location": "Kawah Pemusnah Dunia Terlarang (Cataclysm Crater)",
+      "mining_hazard": "Katastrofik — Radiasi bencana, degradasi alat tambang, & pemicu Local Disaster Event",
+      "base_value": "Barter Relik Mythos / Kontrak Darah Guild (Tidak Dijual Uang)",
+      "currency_tier": "Barter",
+      "tags": [
+        "metal",
+        "meteoric",
+        "mythos",
+        "conceptual",
+        "calamity"
+      ],
+      "wikilinks": [
+        "Calamity Ore",
+        "Sistem Kompleksitas Metalurgi",
+        "Bloodstone Iron",
+        "Voidsteel",
+        "Dark Iron",
+        "Silver",
+        "Solarite",
+        "Chronosteel",
+        "Primordial Ore",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Bijih merah-hitam retak bercahaya mengerikan yang jatuh bersama meteorit pembawa malapetaka era silam. Calamity Ore memancarkan afinitas Conceptual (Calamity & Entropy) — semakin dekat senjata atau pemakainya kepada kehancuran, semakin dahsyat kekuatannya meledak."
+    },
+    {
+      "id": "iridium",
+      "title": "Iridium",
+      "filePath": "01-Metals/Meteoric/Iridium.md",
+      "metal_name": "Iridium",
+      "origin": "Meteoric",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "forging_level": 52,
+      "mana_conductivity": "C",
+      "primary_affinity": "Metal",
+      "secondary_affinity": "Gravity",
+      "base_stats": {
+        "weight": 86,
+        "durability": 88,
+        "hardness": 86,
+        "volatility": 16
+      },
+      "mining_location": "Lapisan Cincin Kawah Meteorit Purba",
+      "mining_hazard": "Tinggi — Batuan luar biasa keras, racun mineral purba, & ekstraksi kimiawi khusus",
+      "base_value": "95 Mana Crystal / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "meteoric",
+        "epic",
+        "catalyst",
+        "stabilizer"
+      ],
+      "wikilinks": [
+        "Iridium",
+        "Sistem Kompleksitas Metalurgi",
+        "Tungsten",
+        "Adamantite",
+        "Neutronium",
+        "Aetherium Shard",
+        "Nebulite",
+        "Magmaite",
+        "Froststeel",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Mythril",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam putih-perak super padat yang diendapkan oleh lapisan debu tumbukan asteroid purba. Iridium nyaris tak dapat terkorosi oleh asam apa pun dan berperan sebagai Thermal Shock Absorber paling vital bagi para ahli metalurgi yang ingin menaklukkan paduan suhu tinggi T3–T5."
+    },
+    {
+      "id": "meteoric-iron",
+      "title": "Meteoric Iron",
+      "filePath": "01-Metals/Meteoric/Meteoric Iron.md",
+      "metal_name": "Meteoric Iron",
+      "origin": "Meteoric",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "forging_level": 28,
+      "mana_conductivity": "B",
+      "primary_affinity": "Metal",
+      "secondary_affinity": "Starlight",
+      "base_stats": {
+        "weight": 62,
+        "durability": 80,
+        "hardness": 78,
+        "volatility": 24
+      },
+      "mining_location": "Kawah Jatuh Bintang & Padang Gurun Meteorit",
+      "mining_hazard": "Sedang-Tinggi — Radiasi sisa api langit, anomali magnetik, & perebutan antar-faksi",
+      "base_value": "80 Gold Coin / Ingot",
+      "currency_tier": "Coin",
+      "tags": [
+        "metal",
+        "meteoric",
+        "rare",
+        "bridge-metal"
+      ],
+      "wikilinks": [
+        "Meteoric Iron",
+        "Konsep Game Engine",
+        "Sistem Kompleksitas Metalurgi",
+        "Iron",
+        "Starlight Steel",
+        "Adamantite",
+        "Voidsteel",
+        "Nebulite",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Lunar Silver",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Besi langit yang ditempa oleh tekanan atmosfer saat meteorit menabrak permukaan dunia. Dengan pola kristal Widmanstätten yang berkilau redup, Meteoric Iron adalah Bridge Metal terpenting di dalam Blacksmith & Crafting Game Engine karena mampu menjembatani logam Terrestrial dan Extraterrestrial."
+    },
+    {
+      "id": "starlight-steel",
+      "title": "Starlight Steel",
+      "filePath": "01-Metals/Meteoric/Starlight Steel.md",
+      "metal_name": "Starlight Steel",
+      "origin": "Meteoric",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T3",
+      "forging_level": 64,
+      "mana_conductivity": "S",
+      "primary_affinity": "Starlight",
+      "secondary_affinity": "Light",
+      "base_stats": {
+        "weight": 36,
+        "durability": 84,
+        "hardness": 82,
+        "volatility": 32
+      },
+      "mining_location": "Puncak Jatuhan Hujan Bintang & Kawah Astral Malam",
+      "mining_hazard": "Sangat Tinggi — Hanya dapat dilacak & dipanen pada malam hari; dijaga entitas astral",
+      "base_value": "220 Aether Token / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "meteoric",
+        "legendary",
+        "starlight"
+      ],
+      "wikilinks": [
+        "Starlight Steel",
+        "Sistem Kompleksitas Metalurgi",
+        "Mythril",
+        "Meteoric Iron",
+        "Lunar Silver",
+        "Nebulite",
+        "Titanium",
+        "Dark Iron",
+        "Voidsteel",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Baja langit berkilau biru-perak dengan bintik cahaya konstan bak galaksi mini di permukaan bilahnya. Starlight Steel ditempa dari inti meteorit kuno yang menyerap cahaya bintang selama eon, menghasilkan senjata ringan dengan tebasan astral penembus zirah fisik."
+    },
+    {
+      "id": "adamantite",
+      "title": "Adamantite",
+      "filePath": "01-Metals/Terrestrial/Adamantite.md",
+      "metal_name": "Adamantite",
+      "origin": "Terrestrial",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T3",
+      "forging_level": 69,
+      "mana_conductivity": "C",
+      "primary_affinity": "Earth",
+      "secondary_affinity": "Metal",
+      "base_stats": {
+        "weight": 84,
+        "durability": 96,
+        "hardness": 95,
+        "volatility": 20
+      },
+      "mining_location": "Perbatasan Mantel Bumi & Celah Lempeng Tektonik Terdalam",
+      "mining_hazard": "Ekstrem — Tekanan mantel & panas masif; hanya bisa dipotong bor/beliung T3+ berkatalis",
+      "base_value": "180 Aether Token / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "legendary",
+        "indestructible"
+      ],
+      "wikilinks": [
+        "Adamantite",
+        "Sistem Kompleksitas Metalurgi",
+        "Tungsten",
+        "Iridium",
+        "Meteoric Iron",
+        "Neutronium",
+        "Nebulite",
+        "Chronosteel",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Primordial Ore",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Puncak ketangguhan material bumi. Berwarna hijau-zamrud gelap kehitaman, Adamantite dikenal sebagai logam yang nyaris tak dapat dihancurkan oleh senjata biasa. Sekali terbentuk dan didinginkan sempurna, bentuknya menolak segala upaya deformasi."
+    },
+    {
+      "id": "bloodstone-iron",
+      "title": "Bloodstone Iron",
+      "filePath": "01-Metals/Terrestrial/Bloodstone Iron.md",
+      "metal_name": "Bloodstone Iron",
+      "origin": "Terrestrial",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T2",
+      "forging_level": 44,
+      "mana_conductivity": "A",
+      "primary_affinity": "Blood",
+      "secondary_affinity": "Soul",
+      "base_stats": {
+        "weight": 58,
+        "durability": 68,
+        "hardness": 70,
+        "volatility": 52
+      },
+      "mining_location": "Sarang Monster Puncak & Kawah Altar Darah Purba",
+      "mining_hazard": "Sangat Tinggi — Predator kelas Boss & efek Blood Drain selama ekstraksi",
+      "base_value": "55 Mana Crystal / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "epic",
+        "blood",
+        "lifesteal"
+      ],
+      "wikilinks": [
+        "Bloodstone Iron",
+        "Sistem Kompleksitas Metalurgi",
+        "Iron",
+        "Dark Iron",
+        "Calamity Ore",
+        "Silver",
+        "Solarite",
+        "Lunar Silver",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Besi merah-anggur gelap yang terbentuk di medan perang purba di mana bijih besi meresap esensi darah dan residu jiwa selama berabad-abad. Bloodstone Iron adalah logam \"hidup\" yang haus pertempuran — memperbaiki retakannya sendiri melalui vitalitas musuh, namun menuntut tumbal dari pemakainya bila dibiarkan kelaparan."
+    },
+    {
+      "id": "copper",
+      "title": "Copper",
+      "filePath": "01-Metals/Terrestrial/Copper.md",
+      "metal_name": "Copper",
+      "origin": "Terrestrial",
+      "rarity_tier": "Normal",
+      "thermal_tier": "T1",
+      "forging_level": 4,
+      "mana_conductivity": "C",
+      "primary_affinity": "Lightning",
+      "secondary_affinity": "Earth",
+      "base_stats": {
+        "weight": 40,
+        "durability": 32,
+        "hardness": 28,
+        "volatility": 8
+      },
+      "mining_location": "Bukit Petir & Tambang Permukaan Dangkal",
+      "mining_hazard": "Rendah — Sambaran petir musiman & monster tambang tingkat rendah",
+      "base_value": "25 Copper Coin / Ingot",
+      "currency_tier": "Coin",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "normal",
+        "lightning"
+      ],
+      "wikilinks": [
+        "Copper",
+        "Konsep Game Engine",
+        "Sistem Kompleksitas Metalurgi",
+        "Iron",
+        "Silver",
+        "Gold",
+        "Dark Iron",
+        "Voidsteel",
+        "Aetherium Shard",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Titanium",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Logam merah-jingga berlimpah yang menjadi tulang punggung conduit mana pemula dan kawat pengikat rune di bengkel tempa. Meski lunak sebagai bilah utama, Copper sangat diandalkan dalam sistem modular Blacksmith & Crafting Game Engine sebagai jalur transmisi petir dan penyeimbang biaya produksi."
+    },
+    {
+      "id": "dark-iron",
+      "title": "Dark Iron",
+      "filePath": "01-Metals/Terrestrial/Dark Iron.md",
+      "metal_name": "Dark Iron",
+      "origin": "Terrestrial",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "forging_level": 32,
+      "mana_conductivity": "B",
+      "primary_affinity": "Shadow",
+      "secondary_affinity": "Fire",
+      "base_stats": {
+        "weight": 68,
+        "durability": 74,
+        "hardness": 76,
+        "volatility": 38
+      },
+      "mining_location": "Medan Perang Purba & Jurang Underdeep",
+      "mining_hazard": "Tinggi — Aura dendam/kutukan pasif, roh prajurit, & kegelapan pekat",
+      "base_value": "65 Gold Coin / Ingot",
+      "currency_tier": "Coin",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "rare",
+        "shadow"
+      ],
+      "wikilinks": [
+        "Sistem Kompleksitas Metalurgi",
+        "Bloodstone Iron",
+        "Voidsteel",
+        "Magmaite",
+        "Calamity Ore",
+        "Silver",
+        "Gold",
+        "Mythril",
+        "Starlight Steel",
+        "Copper",
+        "Dark Iron",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Iron",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Besi hitam jelaga yang terpapar energi bawah tanah dan bara abadi jurang dalam. Permukaannya tidak memantulkan cahaya, melainkan menyerapnya sambil memancarkan hawa panas redup — favorit para prajurit bayangan dan penempa senjata anti-penyihir."
+    },
+    {
+      "id": "froststeel",
+      "title": "Froststeel",
+      "filePath": "01-Metals/Terrestrial/Froststeel.md",
+      "metal_name": "Froststeel",
+      "origin": "Terrestrial",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T2",
+      "forging_level": 41,
+      "mana_conductivity": "A",
+      "primary_affinity": "Frost",
+      "secondary_affinity": "Water",
+      "base_stats": {
+        "weight": 46,
+        "durability": 72,
+        "hardness": 75,
+        "volatility": 45
+      },
+      "mining_location": "Jurang Gletser Abadi & Puncak Tundra Beku Waktu",
+      "mining_hazard": "Sangat Tinggi — Hipotermia ekstrem, badai kristal es, & panen dingin tanpa api",
+      "base_value": "50 Mana Crystal / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "epic",
+        "frost"
+      ],
+      "wikilinks": [
+        "Froststeel",
+        "Sistem Kompleksitas Metalurgi",
+        "Lunar Silver",
+        "Mythril",
+        "Silver",
+        "Magmaite",
+        "Solarite",
+        "Orichalcum",
+        "Tungsten",
+        "Iridium",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Baja biru-es berkabut yang lahir dari urat logam yang membeku ribuan tahun di jantung gletser abadi. Froststeel ditempa menggunakan teknik Cryo-Tempering dan menyebarkan hawa dingin tajam yang membuat zirah lawan menjadi getas seperti kaca."
+    },
+    {
+      "id": "gold",
+      "title": "Gold",
+      "filePath": "01-Metals/Terrestrial/Gold.md",
+      "metal_name": "Gold",
+      "origin": "Terrestrial",
+      "rarity_tier": "Uncommon",
+      "thermal_tier": "T1",
+      "forging_level": 18,
+      "mana_conductivity": "S",
+      "primary_affinity": "Light",
+      "secondary_affinity": "Aether",
+      "base_stats": {
+        "weight": 78,
+        "durability": 25,
+        "hardness": 22,
+        "volatility": 10
+      },
+      "mining_location": "Sungai Aluvial Kuno & Urat Kuarsa Pegunungan",
+      "mining_hazard": "Sedang — Perampok jalur tambang, penjaga tanah, & pajak kerajaan ketat",
+      "base_value": "8 Gold Coin / Ingot",
+      "currency_tier": "Coin",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "uncommon",
+        "conduit"
+      ],
+      "wikilinks": [
+        "Gold",
+        "Konsep Game Engine",
+        "Sistem Kompleksitas Metalurgi",
+        "Orichalcum",
+        "Solarite",
+        "Silver",
+        "Copper",
+        "Dark Iron",
+        "Voidsteel",
+        "Primordial Ore",
+        "Adamantite",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Bukan sekadar simbol kemakmuran, Gold adalah salah satu logam Terrestrial dengan Mana Conductivity S yang tidak pernah berkarat. Dalam sistem modular, emas adalah raja bagi jalur Rune Inlay, soket permata, dan penguat resonansi enchantment."
+    },
+    {
+      "id": "iron",
+      "title": "Iron",
+      "filePath": "01-Metals/Terrestrial/Iron.md",
+      "metal_name": "Iron",
+      "origin": "Terrestrial",
+      "rarity_tier": "Normal",
+      "thermal_tier": "T1",
+      "forging_level": 8,
+      "mana_conductivity": "E",
+      "primary_affinity": "Metal",
+      "secondary_affinity": "Earth",
+      "base_stats": {
+        "weight": 52,
+        "durability": 55,
+        "hardness": 50,
+        "volatility": 5
+      },
+      "mining_location": "Pegunungan Besi & Tambang Rawa Bijih",
+      "mining_hazard": "Rendah — Runtuhan terowongan & gas tambang ringan",
+      "base_value": "60 Copper Coin / Ingot",
+      "currency_tier": "Coin",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "normal",
+        "stabilizer"
+      ],
+      "wikilinks": [
+        "Iron",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi",
+        "Copper",
+        "Meteoric Iron",
+        "Bloodstone Iron",
+        "Mythril",
+        "Aetherium Shard",
+        "Dark Iron",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Adamantite",
+        "Konsep Game Engine"
+      ],
+      "summary": "Fondasi sejati peradaban pandai besi. Iron adalah logam dengan volatilitas terendah di seluruh Wiki Logam - Master Index, menjadikannya standar emas bagi Structural Core dan penstabil utama ketika menjinakkan logam Terrestrial yang liar."
+    },
+    {
+      "id": "magmaite",
+      "title": "Magmaite",
+      "filePath": "01-Metals/Terrestrial/Magmaite.md",
+      "metal_name": "Magmaite",
+      "origin": "Terrestrial",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "forging_level": 61,
+      "mana_conductivity": "B",
+      "primary_affinity": "Magma",
+      "secondary_affinity": "Fire",
+      "base_stats": {
+        "weight": 72,
+        "durability": 70,
+        "hardness": 68,
+        "volatility": 58
+      },
+      "mining_location": "Kaldera Aktif & Gua Tidur Naga Api Purba",
+      "mining_hazard": "Sangat Tinggi — Suhu lahar mematikan, zirah tahan panas T3 wajib, & ancaman naga api",
+      "base_value": "60 Mana Crystal / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "epic",
+        "magma",
+        "volatile"
+      ],
+      "wikilinks": [
+        "Magmaite",
+        "Sistem Kompleksitas Metalurgi",
+        "Orichalcum",
+        "Solarite",
+        "Dark Iron",
+        "Froststeel",
+        "Titanium",
+        "Iridium",
+        "Tungsten",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Primordial Ore",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Bijih hidup dari jantung gunung berapi aktif yang tidak pernah benar-benar dingin. Di balik kerak obsidian gelapnya, urat pijar Magmaite terus berdenyut dengan panas membakar yang sanggup melunakkan zirah musuh pada setiap tebasan."
+    },
+    {
+      "id": "mythril",
+      "title": "Mythril",
+      "filePath": "01-Metals/Terrestrial/Mythril.md",
+      "metal_name": "Mythril",
+      "origin": "Terrestrial",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T2",
+      "forging_level": 36,
+      "mana_conductivity": "S",
+      "primary_affinity": "Aether",
+      "secondary_affinity": "Air",
+      "base_stats": {
+        "weight": 22,
+        "durability": 78,
+        "hardness": 74,
+        "volatility": 22
+      },
+      "mining_location": "Terowongan Sungai Mana & Persimpangan Urat Leyline",
+      "mining_hazard": "Tinggi — Saturasi mana (Mana Sickness) & penjaga roh Leyline",
+      "base_value": "35 Mana Crystal / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "epic",
+        "aether"
+      ],
+      "wikilinks": [
+        "Mythril",
+        "Sistem Kompleksitas Metalurgi",
+        "Silver",
+        "Starlight Steel",
+        "Lunar Silver",
+        "Titanium",
+        "Aetherium Shard",
+        "Froststeel",
+        "Iron",
+        "Dark Iron",
+        "Tungsten",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Voidsteel",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Permata para pandai besi elf dan penyihir tempur. Berkilau perak-biru secerah cahaya pagi, Mythril memadukan bobot seringan bulu, ketahanan setara baja kelas atas, dan Mana Conductivity S yang membuat setiap mantra mengalir tanpa hambatan."
+    },
+    {
+      "id": "orichalcum",
+      "title": "Orichalcum",
+      "filePath": "01-Metals/Terrestrial/Orichalcum.md",
+      "metal_name": "Orichalcum",
+      "origin": "Terrestrial",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "forging_level": 56,
+      "mana_conductivity": "S",
+      "primary_affinity": "Fire",
+      "secondary_affinity": "Light",
+      "base_stats": {
+        "weight": 60,
+        "durability": 85,
+        "hardness": 80,
+        "volatility": 28
+      },
+      "mining_location": "Reruntuhan Peradaban Tenggelam & Kuil Surya Dasar Laut",
+      "mining_hazard": "Sangat Tinggi — Tekanan laut dalam, suplai napas/sihir air, & konstruksi penjaga kuno",
+      "base_value": "55 Mana Crystal / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "epic",
+        "fire"
+      ],
+      "wikilinks": [
+        "Orichalcum",
+        "Sistem Kompleksitas Metalurgi",
+        "Gold",
+        "Solarite",
+        "Magmaite",
+        "Froststeel",
+        "Voidsteel",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam emas-tembaga menyala dari reruntuhan peradaban kuno. Orichalcum memadukan ketangguhan kelas tinggi dengan Mana Conductivity S yang secara alami melipatgandakan kekuatan rune aktif, terutama di bawah cahaya matahari."
+    },
+    {
+      "id": "silver",
+      "title": "Silver",
+      "filePath": "01-Metals/Terrestrial/Silver.md",
+      "metal_name": "Silver",
+      "origin": "Terrestrial",
+      "rarity_tier": "Uncommon",
+      "thermal_tier": "T1",
+      "forging_level": 14,
+      "mana_conductivity": "A",
+      "primary_affinity": "Light",
+      "secondary_affinity": "Water",
+      "base_stats": {
+        "weight": 48,
+        "durability": 38,
+        "hardness": 30,
+        "volatility": 12
+      },
+      "mining_location": "Gua Batu Kapur & Urat Hidrotermal Bawah Tanah",
+      "mining_hazard": "Sedang — Sarang Undead gua & kabut beracun lembap",
+      "base_value": "15 Silver Coin / Ingot",
+      "currency_tier": "Coin",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "uncommon",
+        "light"
+      ],
+      "wikilinks": [
+        "Silver",
+        "Sistem Kompleksitas Metalurgi",
+        "Lunar Silver",
+        "Gold",
+        "Mythril",
+        "Copper",
+        "Dark Iron",
+        "Bloodstone Iron",
+        "Calamity Ore",
+        "Froststeel",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam berkilau putih-dingin yang telah lama dipuja oleh pemburu monster dan perangkai rune pemurnian. Dengan Mana Conductivity A pada suhu tempa rendah (T1), Silver menjadi jembatan ideal menuju penempaan senjata anti-kutukan dan saluran sihir murni."
+    },
+    {
+      "id": "titanium",
+      "title": "Titanium",
+      "filePath": "01-Metals/Terrestrial/Titanium.md",
+      "metal_name": "Titanium",
+      "origin": "Terrestrial",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "forging_level": 24,
+      "mana_conductivity": "D",
+      "primary_affinity": "Air",
+      "secondary_affinity": "Metal",
+      "base_stats": {
+        "weight": 28,
+        "durability": 76,
+        "hardness": 72,
+        "volatility": 15
+      },
+      "mining_location": "Puncak Gunung Berangin & Tebing Badai Dataran Tinggi",
+      "mining_hazard": "Tinggi — Angin badai ekstrem, hipoksia, & alat tambang wajib kelas Rare+",
+      "base_value": "45 Gold Coin / Ingot",
+      "currency_tier": "Coin",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "rare",
+        "lightweight"
+      ],
+      "wikilinks": [
+        "Titanium",
+        "Sistem Kompleksitas Metalurgi",
+        "Tungsten",
+        "Mythril",
+        "Starlight Steel",
+        "Magmaite",
+        "Neutronium",
+        "Iridium",
+        "Gold",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Logam perak-kelabu berteknologi tempa maju yang mematahkan dogma bahwa zirah kuat harus selalu berat. Titanium menawarkan rasio kekuatan-terhadap-bobot yang luar biasa, menjadikannya pilihan utama para assassin, duelist, dan pembuat rangka mekanis berkecepatan tinggi."
+    },
+    {
+      "id": "tungsten",
+      "title": "Tungsten",
+      "filePath": "01-Metals/Terrestrial/Tungsten.md",
+      "metal_name": "Tungsten",
+      "origin": "Terrestrial",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T3",
+      "forging_level": 48,
+      "mana_conductivity": "E",
+      "primary_affinity": "Earth",
+      "secondary_affinity": "Gravity",
+      "base_stats": {
+        "weight": 90,
+        "durability": 82,
+        "hardness": 88,
+        "volatility": 18
+      },
+      "mining_location": "Inti Gunung Mati & Zona Tektonik Kerak Dalam",
+      "mining_hazard": "Tinggi — Tekanan batuan ekstrem, panas sisa vulkanik, & beliung T3 wajib",
+      "base_value": "12 Lesser Mana Stone / Ingot",
+      "currency_tier": "Mana Stone",
+      "tags": [
+        "metal",
+        "terrestrial",
+        "rare",
+        "heavy"
+      ],
+      "wikilinks": [
+        "Tungsten",
+        "Sistem Kompleksitas Metalurgi",
+        "Titanium",
+        "Iridium",
+        "Adamantite",
+        "Neutronium",
+        "Froststeel",
+        "Mythril",
+        "Orichalcum",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Magmaite",
+        "Wiki Logam - Master Index",
+        "Konsep Game Engine"
+      ],
+      "summary": "Raksasa termal dari perut bumi. Tungsten memiliki titik leleh tertinggi di antara logam non-magis Terrestrial (3.422°C) dan kepadatan luar biasa yang mengubah setiap ayunan palu perang atau proyektil menjadi hantaman penghancur zirah."
+    }
+  ],
+  "weapons": [
+    {
+      "id": "aethel-null-the-quiet-end",
+      "title": "Aethel-Null, The Quiet End",
+      "filePath": "02-Weapons/Entries/Aethel-Null, The Quiet End.md",
+      "item_name": "Aethel-Null, The Quiet End",
+      "category": "Weapon - Melee (Godly Greatsword / Anomaly)",
+      "rarity_tier": "Godly",
+      "thermal_tier": "T5",
+      "metals_used": [
+        "Voidsteel",
+        "Aetherium Shard"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Rift-Devourer Paradox",
+        "Spatial-Tether",
+        "Spell Erasure"
+      ],
+      "is_unique_1_of_1": true,
+      "tags": [
+        "weapon",
+        "melee",
+        "greatsword",
+        "godly",
+        "1-of-1",
+        "anomaly",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Konsep Game Engine",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Voidsteel",
+        "Aetherium Shard",
+        "Sistem Kompleksitas Metalurgi",
+        "Dimensional Containment Tongs",
+        "Ensiklopedia Item Dunia (Canonical Catalog)"
+      ],
+      "summary": "Aethel-Null, The Quiet End terikat Hukum Tunggal (1-of-1) dan Finality Lock (Konsep Game Engine & Hukum Keterbatasan & Kemustahilan). Hanya 1 (satu) bilah ini yang boleh ada di seluruh dunia; bentuk dan komposisinya terkunci permanen sejak pertama kali selesai ditempa."
+    },
+    {
+      "id": "aether-rail-cannon",
+      "title": "Aether-Rail Cannon",
+      "filePath": "02-Weapons/Entries/Aether-Rail Cannon.md",
+      "item_name": "Aether-Rail Cannon",
+      "category": "Weapon - Ranged (Arcane Railgun)",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Orichalcum",
+        "Gold",
+        "Meteoric Iron"
+      ],
+      "core_used": "Storm Heart",
+      "traits": [
+        "Stored-Action",
+        "Lightning Overdrive"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "ranged",
+        "legendary",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Storm Heart",
+        "Orichalcum",
+        "Gold",
+        "Meteoric Iron",
+        "Copper",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Meriam rel elektromagnetik-mana dua laras yang mempercepat tombak logam hingga menembus kecepatan suara menggunakan daya badai Storm Heart. Puncak rekayasa persenjataan jarak jauh kelas Legendary."
+    },
+    {
+      "id": "bunker-buster-piledriver",
+      "title": "Bunker-Buster Piledriver",
+      "filePath": "02-Weapons/Entries/Bunker-Buster Piledriver.md",
+      "item_name": "Bunker-Buster Piledriver",
+      "category": "Weapon - Melee (Pneumatic Stake / Heavy Fist)",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Tungsten",
+        "Magmaite",
+        "Iron"
+      ],
+      "core_used": "Dragon Stone",
+      "traits": [
+        "Armor Melt",
+        "Stored-Action"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "mechanical",
+        "epic",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Dragon Stone",
+        "Tungsten",
+        "Magmaite",
+        "Iron",
+        "Froststeel",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Pasak penghancur raksasa berlengan piston yang ditenagai tekanan api Dragon Stone. Memadukan pasak padat Tungsten yang membara oleh ruang bakar Magmaite di dalam selubung stabil Iron untuk meledakkan zirah benteng dari jarak nol."
+    },
+    {
+      "id": "calamity-censer-flail",
+      "title": "Calamity Censer-Flail",
+      "filePath": "02-Weapons/Entries/Calamity Censer-Flail.md",
+      "item_name": "Calamity Censer-Flail",
+      "category": "Weapon - Melee (Flail / Censer)",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Iridium",
+        "Calamity Ore",
+        "Dark Iron"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Blood-Fed / Momentum",
+        "Aura of Ruin"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "flail",
+        "legendary",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Calamity Ore",
+        "Iridium",
+        "Dark Iron",
+        "Dimensional Containment Tongs",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Pedupaan perang berantai berat yang di dalam sangkarnya berpijar bongkahan Calamity Ore. Setiap ayunan menyebarkan asap entropi gelap yang merapuhkan zirah musuh dan melipatgandakan kerusakan seiring memburuknya kondisi pertempuran."
+    },
+    {
+      "id": "clockwork-prosthetic-arm-valkyrie",
+      "title": "Clockwork Prosthetic Arm Valkyrie",
+      "filePath": "02-Weapons/Entries/Clockwork Prosthetic Arm Valkyrie.md",
+      "item_name": "Clockwork Prosthetic Arm Valkyrie",
+      "category": "Weapon - Prosthetic & Cyber-Fantasy",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Titanium",
+        "Orichalcum"
+      ],
+      "core_used": "Kinetic Spring",
+      "traits": [
+        "Symbiotic Bond",
+        "Stored-Action"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "prosthetic",
+        "kitbashing",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Titanium",
+        "Orichalcum",
+        "Kinetic Spring",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Lengan prostetik mekanis berpresisi tinggi yang menyatu langsung dengan bahu prajurit. Memadukan rangka ultra-ringan Titanium, sirkuit roda gigi hidup Orichalcum, dan piston torsi Kinetic Spring untuk melancarkan pukulan pilebunker maupun tebasan perisai lengan."
+    },
+    {
+      "id": "crescent-moon-chakram",
+      "title": "Crescent Moon-Chakram",
+      "filePath": "02-Weapons/Entries/Crescent Moon-Chakram.md",
+      "item_name": "Crescent Moon-Chakram",
+      "category": "Weapon - Thrown / Chakram",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Lunar Silver",
+        "Mythril"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Lunar / Solar Cycle",
+        "Echo / Afterimage"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "thrown",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Mythril",
+        "Lunar Silver",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Cakram sabit ganda yang berputar nyaris tanpa suara di udara malam. Memadukan kelincahan kristal Mythril dengan sisi tajam ilusi Lunar Silver yang sanggup membelokkan lintasan lemparan di tengah udara."
+    },
+    {
+      "id": "eclipse-twin-sabers",
+      "title": "Eclipse Twin-Sabers",
+      "filePath": "02-Weapons/Entries/Eclipse Twin-Sabers.md",
+      "item_name": "Eclipse Twin-Sabers",
+      "category": "Weapon - Melee (Dual Sabers / Anomaly)",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Magmaite",
+        "Froststeel",
+        "Orichalcum"
+      ],
+      "core_used": "Dual Polarity Core",
+      "traits": [
+        "Thermodynamic Shift",
+        "Thermal-Shock Anomaly"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "dual-wield",
+        "anomaly",
+        "legendary",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Magmaite",
+        "Froststeel",
+        "Orichalcum",
+        "Dual Polarity Core",
+        "Iridium",
+        "Sistem Kompleksitas Metalurgi",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Sepasang pedang lengkung (Twin-Sabers) mahakarya Anomaly Forging: satu bilah berurat bara Magmaite dan satu bilah berkabut beku Froststeel, keduanya dibingkai tulang punggung Orichalcum dan disinkronkan oleh Dual Polarity Core untuk meledakkan Thermal Shock di setiap kombo silang."
+    },
+    {
+      "id": "frostbite-katana-yukikaze",
+      "title": "Frostbite Katana Yukikaze",
+      "filePath": "02-Weapons/Entries/Frostbite Katana Yukikaze.md",
+      "item_name": "Frostbite Katana Yukikaze",
+      "category": "Weapon - Melee (Katana)",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Froststeel",
+        "Silver"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Permafrost Draw",
+        "Fragile-Nova"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "katana",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Froststeel",
+        "Silver",
+        "Magmaite",
+        "Solarite",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Katana tipis berkabut biru-perak yang ditempa dengan metode dingin murni (Cryo-Folding). Setiap hunusan cepat (Iaijutsu) dari sarungnya melepaskan gelombang angin salju yang membekukan zirah musuh hingga getas seperti kaca."
+    },
+    {
+      "id": "gilded-militia-blade",
+      "title": "Gilded Militia-Blade",
+      "filePath": "02-Weapons/Entries/Gilded Militia-Blade.md",
+      "item_name": "Gilded Militia-Blade",
+      "category": "Weapon - Melee (Longsword)",
+      "rarity_tier": "Normal",
+      "thermal_tier": "T1",
+      "metals_used": [
+        "Iron",
+        "Copper",
+        "Gold"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Entry Enchant Conduit",
+        "Forgemaster's Anchor"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "normal",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Iron",
+        "Copper",
+        "Gold",
+        "Tungsten",
+        "Adamantite",
+        "Konsep Game Engine",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Pedang panjang standar perwira milisi kota yang tampak sederhana namun cerdik secara metalurgi: berinti baja Iron yang tangguh, diikat kawat Copper, dan diperkaya alur tipis inlay Gold agar mampu menampung satu enchantment dasar tanpa membengkakkan biaya produksi."
+    },
+    {
+      "id": "nebula-weave-razor-cloak",
+      "title": "Nebula-Weave Razor Cloak",
+      "filePath": "02-Weapons/Entries/Nebula-Weave Razor Cloak.md",
+      "item_name": "Nebula-Weave Razor Cloak",
+      "category": "Weapon - Wearable Weapon",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Nebulite",
+        "Starlight Steel"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Adaptive Morph",
+        "Growth / Evolution"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "wearable",
+        "kitbashing",
+        "mythos",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Nebulite",
+        "Starlight Steel",
+        "Dimensional Containment Tongs",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Jubah perang logam cair berkilau ungu-emas bintang yang melambai bagai kabut galaksi. Terbuat dari tenunan semi-gas Nebulite yang diperkuat benang tajam Starlight Steel, berubah seketika menjadi puluhan cambuk pisau, sayap tombak, atau perisai astral sesuai kehendak pemakainya."
+    },
+    {
+      "id": "neutronium-maul-world-sinker",
+      "title": "Neutronium Maul World-Sinker",
+      "filePath": "02-Weapons/Entries/Neutronium Maul World-Sinker.md",
+      "item_name": "Neutronium Maul World-Sinker",
+      "category": "Weapon - Melee (Greatmaul)",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Neutronium",
+        "Aetherium Shard"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Weight-Inversion",
+        "Gravity Well Impact"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "hammer",
+        "anomaly",
+        "mythos",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Neutronium",
+        "Aetherium Shard",
+        "Sistem Kompleksitas Metalurgi",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Palu perang raksasa yang kepalanya menyimpan inti bintang runtuh Neutronium, dibalut cincin penghapus gravitasi Aetherium Shard yang hanya padam tepat pada sepersepuluh detik sebelum hantaman menyentuh musuh."
+    },
+    {
+      "id": "orbiting-coffin-gravedigger",
+      "title": "Orbiting Coffin Gravedigger",
+      "filePath": "02-Weapons/Entries/Orbiting Coffin Gravedigger.md",
+      "item_name": "Orbiting Coffin Gravedigger",
+      "category": "Weapon - Autonomous & Puppetry",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Adamantite",
+        "Aetherium Shard"
+      ],
+      "core_used": "Gravity Node",
+      "traits": [
+        "Weight-Inversion",
+        "Spatial-Tether"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "autonomous",
+        "kitbashing",
+        "legendary",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Adamantite",
+        "Gravity Node",
+        "Aetherium Shard",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Peti mati baja Adamantite raksasa yang melayang sunyi mengikuti punggung pemakainya lewat tarikan Gravity Node dan serpihan Aetherium Shard. Berfungsi sekaligus sebagai perisai otonom tak tertembus, palu jatuh penghancur, dan kurungan taktis."
+    },
+    {
+      "id": "primordial-forged-claymore-genesis",
+      "title": "Primordial-Forged Claymore Genesis",
+      "filePath": "02-Weapons/Entries/Primordial-Forged Claymore Genesis.md",
+      "item_name": "Primordial-Forged Claymore Genesis",
+      "category": "Weapon - Melee (Cosmic Claymore)",
+      "rarity_tier": "Cosmic",
+      "thermal_tier": "T5",
+      "metals_used": [
+        "Primordial Ore",
+        "Solarite",
+        "Lunar Silver"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Law Rewrite",
+        "Lunar / Solar Cycle",
+        "Growth / Evolution"
+      ],
+      "is_unique_1_of_1": true,
+      "tags": [
+        "weapon",
+        "melee",
+        "claymore",
+        "cosmic",
+        "1-of-1",
+        "anomaly",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Konsep Game Engine",
+        "Solarite",
+        "Lunar Silver",
+        "Primordial Ore",
+        "Dimensional Containment Tongs",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Genesis adalah artefak Cosmic yang tunduk pada Hukum Tunggal (1-of-1) Mutlak (Konsep Game Engine). Hanya 1 (satu) bilah Genesis yang boleh eksis di seluruh sejarah dunia aktif; penciptaannya langsung diumumkan pada World Singularity Registry dan memicu World Event."
+    },
+    {
+      "id": "resonance-violin-shatterstring",
+      "title": "Resonance Violin Shatterstring",
+      "filePath": "02-Weapons/Entries/Resonance Violin Shatterstring.md",
+      "item_name": "Resonance Violin Shatterstring",
+      "category": "Weapon - Acoustic & Musical",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Mythril",
+        "Silver"
+      ],
+      "core_used": "Wind Crystal",
+      "traits": [
+        "Acoustic Resonance",
+        "Fragile-Nova"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "acoustic",
+        "kitbashing",
+        "rare",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Mythril",
+        "Silver",
+        "Wind Crystal",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Biola tempur berbadan logam tipis Mythril dengan busur gesek bertepi tajam Silver. Mengubah denting kristal dan aliran udara Wind Crystal menjadi gelombang sonik pemecah kaca, zirah es, dan konsentrasi mantra lawan."
+    },
+    {
+      "id": "ripper-gear-cleaver",
+      "title": "Ripper Gear-Cleaver",
+      "filePath": "02-Weapons/Entries/Ripper Gear-Cleaver.md",
+      "item_name": "Ripper Gear-Cleaver",
+      "category": "Weapon - Melee (Motorized Cleaver)",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Iron",
+        "Copper"
+      ],
+      "core_used": "Aether Turbine",
+      "traits": [
+        "Blood-Fed / Momentum",
+        "Serrated Overdrive"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "mechanical",
+        "rare",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Aether Turbine",
+        "Iron",
+        "Copper",
+        "Adamantite",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Golok perang besar bermata gergaji rantai yang diputar oleh turbin mini Aether Turbine. Memanfaatkan rangka Iron yang kokoh dan jalur transmisi Copper untuk merobek daging monster berlapis kulit tebal maupun zirah menengah."
+    },
+    {
+      "id": "sanguine-spine-whip",
+      "title": "Sanguine Spine-Whip",
+      "filePath": "02-Weapons/Entries/Sanguine Spine-Whip.md",
+      "item_name": "Sanguine Spine-Whip",
+      "category": "Weapon - Melee (Segmented Whip-Blade)",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Bloodstone Iron",
+        "Dark Iron"
+      ],
+      "core_used": "Monster Heart",
+      "traits": [
+        "Blood-Fed / Momentum",
+        "Symbiotic Bond",
+        "Ego / Personality"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "whip",
+        "sentient",
+        "mythos",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Bloodstone Iron",
+        "Dark Iron",
+        "Monster Heart",
+        "Blood-Oath Plate",
+        "Silver",
+        "Solarite",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Library Sifat & Perilaku (Trait Matrix)",
+        "Hukum Keterbatasan & Kemustahilan"
+      ],
+      "summary": "Pedang beruas tulang belakang hidup yang dapat memanjang seketika menjadi cambuk bergerigi sepanjang empat meter. Ditempa dari urat hidup Bloodstone Iron dan Dark Iron dengan Monster Heart berdetak di pelindung gagangnya—membuat senjata ini berburu dan melilit mangsanya dengan kesadaran liar (Ego)."
+    },
+    {
+      "id": "siege-breaker-arbalest",
+      "title": "Siege-Breaker Arbalest",
+      "filePath": "02-Weapons/Entries/Siege-Breaker Arbalest.md",
+      "item_name": "Siege-Breaker Arbalest",
+      "category": "Weapon - Ranged (Heavy Crossbow)",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Tungsten",
+        "Iron"
+      ],
+      "core_used": "Kinetic Spring",
+      "traits": [
+        "Kinetic Piercer",
+        "Recoil Anchor"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "ranged",
+        "rare",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Kinetic Spring",
+        "Tungsten",
+        "Iron",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Busur silang pengepungan berbobot berat yang digerakkan pegas torsi Kinetic Spring. Dirancang khusus untuk menghancurkan menara pelindung, gerbang baja, dan perisai kavaleri berat dari jarak menengah."
+    },
+    {
+      "id": "solar-flare-sling",
+      "title": "Solar-Flare Sling",
+      "filePath": "02-Weapons/Entries/Solar-Flare Sling.md",
+      "item_name": "Solar-Flare Sling",
+      "category": "Weapon - Ranged (Sling)",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Solarite",
+        "Iridium"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Lunar / Solar Cycle",
+        "Corona Detonation"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "ranged",
+        "mythos",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Solarite",
+        "Iridium",
+        "Aether-Lens Monocle",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Umban tempur sederhana secara siluet, namun mengerikan secara material: kantong ayunnya ditempa dari jalinan Solarite berisolasi Iridium yang mengubah batu atau peluru logam biasa menjadi proyektil plasma korona bintang."
+    },
+    {
+      "id": "storm-caller-pike",
+      "title": "Storm-Caller Pike",
+      "filePath": "02-Weapons/Entries/Storm-Caller Pike.md",
+      "item_name": "Storm-Caller Pike",
+      "category": "Weapon - Melee (Polearm / Pike)",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Titanium",
+        "Copper",
+        "Silver"
+      ],
+      "core_used": "Storm Heart",
+      "traits": [
+        "Lightning Conduit",
+        "Anti-Cavalry Reach"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "polearm",
+        "rare",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Titanium",
+        "Copper",
+        "Silver",
+        "Storm Heart",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Tombak panjang bertangkai ringan Titanium yang dililit kumparan Copper dan bermata tajam berlapis Silver. Saat inti Storm Heart di lehernya dipicu, ujung tombak memanggil sambaran petir lurus yang melumpuhkan kavaleri maupun monster terbang rendah."
+    },
+    {
+      "id": "switch-glaive-pendulum",
+      "title": "Switch-Glaive Pendulum",
+      "filePath": "02-Weapons/Entries/Switch-Glaive Pendulum.md",
+      "item_name": "Switch-Glaive Pendulum",
+      "category": "Weapon - Melee (Transforming Polearm)",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Titanium",
+        "Orichalcum"
+      ],
+      "core_used": "Kinetic Spring",
+      "traits": [
+        "Kinetic Switch-Morph",
+        "Blood-Fed / Momentum"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "melee",
+        "transforming",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Kinetic Spring",
+        "Orichalcum",
+        "Titanium",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Wiki Logam - Master Index"
+      ],
+      "summary": "Senjata transformasi berengsel pegas yang beralih mulus di tengah ayunan antara tombak sabit panjang (Glaive) dan pedang besar dua-sisi (Twin-Cleaver), digerakkan oleh ketegangan Kinetic Spring dan kilau rune Orichalcum."
+    },
+    {
+      "id": "tailor-s-giant-shears-fate-cut",
+      "title": "Tailor's Giant Shears Fate-Cut",
+      "filePath": "02-Weapons/Entries/Tailor's Giant Shears Fate-Cut.md",
+      "item_name": "Tailor's Giant Shears Fate-Cut",
+      "category": "Weapon - Everyday & Aesthetic (Giant Shears)",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Dark Iron",
+        "Silver"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Anomaly Tension Edge",
+        "Thread Sever"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "everyday",
+        "kitbashing",
+        "anomaly",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Dark Iron",
+        "Silver",
+        "Sistem Kompleksitas Metalurgi",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kitbashing & Kreativitas Bebas"
+      ],
+      "summary": "Gunting penjahit raksasa sepanjang hampir dua meter dengan dua bilah yang secara alami saling membenci—satu ditempa dari Dark Iron dan satunya dari Silver—yang hanya bersentuhan pada satu titik gesekan mematikan saat kedua gagangnya dirapatkan."
+    },
+    {
+      "id": "tuning-fork-lance-silent-bell",
+      "title": "Tuning-Fork Lance Silent Bell",
+      "filePath": "02-Weapons/Entries/Tuning-Fork Lance Silent Bell.md",
+      "item_name": "Tuning-Fork Lance Silent Bell",
+      "category": "Weapon - Acoustic / Polearm (Godly Anomaly)",
+      "rarity_tier": "Godly",
+      "thermal_tier": "T5",
+      "metals_used": [
+        "Chronosteel",
+        "Voidsteel"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Echo / Afterimage",
+        "Stored-Action",
+        "Timeless Null"
+      ],
+      "is_unique_1_of_1": true,
+      "tags": [
+        "weapon",
+        "acoustic",
+        "godly",
+        "1-of-1",
+        "anomaly",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Konsep Game Engine",
+        "Chronosteel",
+        "Voidsteel",
+        "Dimensional Containment Tongs",
+        "Sistem Kompleksitas Metalurgi",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kitbashing & Kreativitas Bebas"
+      ],
+      "summary": "Silent Bell terikat Hukum Tunggal (1-of-1) (Konsep Game Engine). Hanya 1 (satu) eksemplar tombak garpu tala ini yang dapat eksis secara aktif di seluruh dunia; upaya menduplikasinya akan memicu Paradox Rejection dan melenyapkan bahan tempa."
+    },
+    {
+      "id": "wind-singer-recurve",
+      "title": "Wind-Singer Recurve",
+      "filePath": "02-Weapons/Entries/Wind-Singer Recurve.md",
+      "item_name": "Wind-Singer Recurve",
+      "category": "Weapon - Ranged (Bow)",
+      "rarity_tier": "Normal",
+      "thermal_tier": "T1",
+      "metals_used": [
+        "Titanium",
+        "Copper"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Acoustic Whisper",
+        "Featherweight Draw"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "weapon",
+        "ranged",
+        "normal",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Titanium",
+        "Copper",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Logam - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Busur lengkung ganda (recurve) ringan andalan para pengintai pegunungan. Memadukan kelenturan rangka Titanium tipis dengan gulungan kawat Copper untuk menyalurkan kilatan statis ringan pada tiap anak panah."
+    }
+  ],
+  "cores": [
+    {
+      "id": "aether-turbine",
+      "title": "Aether Turbine",
+      "filePath": "03-Cores/Entries/Aether Turbine.md",
+      "core_name": "Aether Turbine",
+      "core_class": "Aether",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "affinity": "Aether",
+      "energy_output": 55,
+      "power_bonus": 28,
+      "volatility_delta": 12,
+      "ais_delta": 6,
+      "is_mechanical": true,
+      "trade_off": "Menguras mana secara berkelanjutan dan menghasilkan deru keras (-60% Stealth).",
+      "compatible_metals": [
+        "Adamantite",
+        "Orichalcum",
+        "Starlight Steel",
+        "Titanium",
+        "Iron"
+      ],
+      "tags": [
+        "core-module",
+        "aether",
+        "mechanical"
+      ],
+      "wikilinks": [
+        "Aether Core",
+        "Orichalcum",
+        "Starlight Steel",
+        "Adamantite",
+        "Titanium",
+        "Ripper Gear-Cleaver",
+        "Juggernaut-Plate Colossus",
+        "Star-Forge Exoskeleton",
+        "Rune-Tipped Adamantite Drill",
+        "Faksi & Wilayah Dunia",
+        "02 - Linimasa Sejarah (5 Ages of the Forge)"
+      ],
+      "summary": "Turbin putar bertenaga aliran Aether murni yang menggerakkan rangka eksoskeleton raksasa, bor mantel bumi, hingga gergaji rantai tempur dengan Weight Offset hidrolik masif."
+    },
+    {
+      "id": "anti-rad-core",
+      "title": "Anti-Rad Core",
+      "filePath": "03-Cores/Entries/Anti-Rad Core.md",
+      "core_name": "Anti-Rad Core",
+      "core_class": "Stabilizer",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "affinity": "Earth",
+      "energy_output": 45,
+      "power_bonus": 15,
+      "volatility_delta": -10,
+      "ais_delta": -10,
+      "is_mechanical": true,
+      "trade_off": "Menambah bobot zirah secara signifikan dan tidak memberikan bonus daya serang ofensif.",
+      "compatible_metals": [
+        "Iridium",
+        "Magmaite",
+        "Froststeel",
+        "Tungsten"
+      ],
+      "tags": [
+        "core-module",
+        "stabilizer",
+        "hazard-mitigation"
+      ],
+      "wikilinks": [
+        "Calamity Ore",
+        "Stabilizer Core",
+        "Iridium",
+        "Orichalcum",
+        "Tungsten",
+        "Magmaite",
+        "Froststeel",
+        "Calamity-Diver Suit",
+        "Hierarki & Spesialisasi Penempa",
+        "03 - Atlas Geografi & Ekosistem Bioma"
+      ],
+      "summary": "Modul penyaring berlapis karbon-iridium yang menetralkan radiasi bencana dari Calamity Ore sekaligus menyeimbangkan sirkuit panas-dingin di dalam zirah ekspedisi tambang ekstrem."
+    },
+    {
+      "id": "astral-crystal",
+      "title": "Astral Crystal",
+      "filePath": "03-Cores/Entries/Astral Crystal.md",
+      "core_name": "Astral Crystal",
+      "core_class": "Stellar",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "affinity": "Starlight",
+      "energy_output": 40,
+      "power_bonus": 14,
+      "volatility_delta": 5,
+      "ais_delta": -4,
+      "is_mechanical": false,
+      "trade_off": "Rentan retak jika terpapar radiasi panas Solarite secara langsung tanpa filter.",
+      "compatible_metals": [
+        "Starlight Steel",
+        "Silver",
+        "Lunar Silver",
+        "Mythril"
+      ],
+      "tags": [
+        "core-module",
+        "stellar",
+        "optic"
+      ],
+      "wikilinks": [
+        "Stellar Core",
+        "Silver",
+        "Mythril",
+        "Starlight Steel",
+        "Lunar Silver",
+        "Aether-Lens Monocle",
+        "Siklus Dunia & World Events",
+        "Faksi & Wilayah Dunia"
+      ],
+      "summary": "Kristal bintang bening berwarna biru-perak yang mampu membaca spektrum panas tungku, memetakan aliran Leyline, dan memperlebar jendela presisi tempa bagi para pandai besi ahli maupun penjelajah tambang."
+    },
+    {
+      "id": "dragon-stone",
+      "title": "Dragon Stone",
+      "filePath": "03-Cores/Entries/Dragon Stone.md",
+      "core_name": "Dragon Stone",
+      "core_class": "Thermal",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "affinity": "Fire",
+      "energy_output": 90,
+      "power_bonus": 48,
+      "volatility_delta": 20,
+      "ais_delta": 5,
+      "is_mechanical": false,
+      "trade_off": "Memancing agresi naga hidup di radius luas dan memicu Core Fracture pada logam di bawah Mana S.",
+      "compatible_metals": [
+        "Magmaite",
+        "Adamantite",
+        "Orichalcum",
+        "Tungsten",
+        "Solarite"
+      ],
+      "tags": [
+        "core-module",
+        "thermal",
+        "dragon"
+      ],
+      "wikilinks": [
+        "Thermal Core",
+        "Orichalcum",
+        "Magmaite",
+        "Adamantite",
+        "Iron",
+        "Tungsten",
+        "Solarite",
+        "Bunker-Buster Piledriver",
+        "Portable Forge-Cube",
+        "03 - Atlas Geografi & Ekosistem Bioma",
+        "Wiki Fauna & Bagian Monster",
+        "The Forge Constellation (Passive Web)"
+      ],
+      "summary": "Jantung api naga purba yang terus menyala tanpa bahan bakar selama ribuan tahun—mendongkrak daya pijar Fire/Magma, mendorong tekanan pasak piledriver penghancur benteng, hingga menyalakan tungku portabel kelas T4."
+    },
+    {
+      "id": "dual-polarity-core",
+      "title": "Dual Polarity Core",
+      "filePath": "03-Cores/Entries/Dual Polarity Core.md",
+      "core_name": "Dual Polarity Core",
+      "core_class": "Stabilizer",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "affinity": "Aether",
+      "energy_output": 80,
+      "power_bonus": 36,
+      "volatility_delta": -12,
+      "ais_delta": -18,
+      "is_mechanical": false,
+      "trade_off": "Retak permanen bila dipaksa menengahi konflik Paradoxical (T5) tanpa katalis Primordial.",
+      "compatible_metals": [
+        "Orichalcum",
+        "Gold",
+        "Magmaite",
+        "Froststeel",
+        "Solarite",
+        "Lunar Silver"
+      ],
+      "tags": [
+        "core-module",
+        "stabilizer",
+        "anomaly-forging"
+      ],
+      "wikilinks": [
+        "Magmaite",
+        "Froststeel",
+        "Solarite",
+        "Lunar Silver",
+        "Stabilizer Core",
+        "Orichalcum",
+        "Gold",
+        "Fulgurite-Gold",
+        "Eclipse Twin-Sabers",
+        "Resonance Signet Harmony",
+        "Siklus Dunia & World Events",
+        "07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah"
+      ],
+      "summary": "Inti penengah berkutub kembar yang menyelaraskan dua logam Opposing Polarity (seperti Magmaite × Froststeel atau Solarite × Lunar Silver), memotong Alloy Instability Score secara drastis untuk melahirkan Anomaly Forging yang stabil."
+    },
+    {
+      "id": "gravity-node",
+      "title": "Gravity Node",
+      "filePath": "03-Cores/Entries/Gravity Node.md",
+      "core_name": "Gravity Node",
+      "core_class": "Gravity",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "affinity": "Gravity",
+      "energy_output": 75,
+      "power_bonus": 38,
+      "volatility_delta": 14,
+      "ais_delta": 4,
+      "is_mechanical": true,
+      "trade_off": "Bila terkena Dispel atau medan Voidsteel, seluruh bobot asli langsung jatuh menghantam seketika.",
+      "compatible_metals": [
+        "Aetherium Shard",
+        "Adamantite",
+        "Neutronium",
+        "Titanium"
+      ],
+      "tags": [
+        "core-module",
+        "gravity",
+        "mitigation"
+      ],
+      "wikilinks": [
+        "Neutronium",
+        "Adamantite",
+        "Gravity Core",
+        "Aetherium Shard",
+        "Orichalcum",
+        "Titanium",
+        "Atlas Gravity-Belt",
+        "Orbiting Coffin Gravedigger",
+        "Faksi & Wilayah Dunia"
+      ],
+      "summary": "Regulator medan gravitasi presisi yang mengaktifkan Weight-Inversion, meniadakan beban ekstrem Neutronium maupun Adamantite, serta memungkinkan objek masif mengorbit sunyi di belakang punggung pemakainya."
+    },
+    {
+      "id": "kinetic-spring",
+      "title": "Kinetic Spring",
+      "filePath": "03-Cores/Entries/Kinetic Spring.md",
+      "core_name": "Kinetic Spring",
+      "core_class": "Kinetic",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "affinity": "Metal",
+      "energy_output": 20,
+      "power_bonus": 18,
+      "volatility_delta": 6,
+      "ais_delta": 4,
+      "is_mechanical": true,
+      "trade_off": "Rentan Gear-Jam saat over-compression atau terkena pembekuan mendadak.",
+      "compatible_metals": [
+        "Iron",
+        "Titanium",
+        "Tungsten",
+        "Orichalcum",
+        "Meteoric Iron"
+      ],
+      "tags": [
+        "core-module",
+        "kinetic",
+        "mechanical"
+      ],
+      "wikilinks": [
+        "Kinetic Core",
+        "Iron",
+        "Titanium",
+        "Orichalcum",
+        "Tungsten",
+        "Meteoric Iron",
+        "Siege-Breaker Arbalest",
+        "Clockwork Prosthetic Arm Valkyrie",
+        "Switch-Glaive Pendulum",
+        "Aegis of the Fallen Star",
+        "05 - Peta Makro, Kota Besar, & Jalur Dagang",
+        "Faksi & Wilayah Dunia"
+      ],
+      "summary": "Menyimpan energi pegas torsi tinggi dari setiap benturan atau kokangan mekanis, lalu melepaskannya dalam sepersekian detik untuk membuka mode transformasi senjata, tembakan bertekanan, atau pantulan perisai (recoil)."
+    },
+    {
+      "id": "magnetic-coil",
+      "title": "Magnetic Coil",
+      "filePath": "03-Cores/Entries/Magnetic Coil.md",
+      "core_name": "Magnetic Coil",
+      "core_class": "Kinetic",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "affinity": "Lightning",
+      "energy_output": 50,
+      "power_bonus": 24,
+      "volatility_delta": 10,
+      "ais_delta": 3,
+      "is_mechanical": true,
+      "trade_off": "Menarik proyektil logam lawan bila polaritas terbalik dan terganggu oleh medan EMP.",
+      "compatible_metals": [
+        "Meteoric Iron",
+        "Copper",
+        "Aetherium Shard",
+        "Titanium"
+      ],
+      "tags": [
+        "core-module",
+        "kinetic",
+        "electromagnetic"
+      ],
+      "wikilinks": [
+        "Kinetic Core",
+        "Copper",
+        "Meteoric Iron",
+        "Orichalcum",
+        "Aetherium Shard",
+        "Titanium",
+        "Orbital Guard-Plates Halo",
+        "07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah"
+      ],
+      "summary": "Kumparan induktor elektromagnetik-mana yang menciptakan medan orbit stabil di sekitar pengguna, memungkinkan pelat perisai atau bilah melayang berputar secara otonom untuk intersepsi 360 derajat."
+    },
+    {
+      "id": "monster-heart",
+      "title": "Monster Heart",
+      "filePath": "03-Cores/Entries/Monster Heart.md",
+      "core_name": "Monster Heart",
+      "core_class": "Sanguine",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "affinity": "Blood",
+      "energy_output": 65,
+      "power_bonus": 32,
+      "volatility_delta": 16,
+      "ais_delta": 8,
+      "is_mechanical": false,
+      "trade_off": "Memicu Blood Toll pada pemilik dan ditolak mentah-mentah oleh fisiologi Kineti-Construct.",
+      "compatible_metals": [
+        "Bloodstone Iron",
+        "Dark Iron",
+        "Orichalcum"
+      ],
+      "tags": [
+        "core-module",
+        "sanguine",
+        "living-core"
+      ],
+      "wikilinks": [
+        "Sanguine Core",
+        "Bloodstone Iron",
+        "Dark Iron",
+        "Sanguine Spine-Whip",
+        "Blood-Oath Plate",
+        "Wiki Fauna & Bagian Monster",
+        "04 - Hukum Sosial, Ekonomi, & Moralitas Tabu",
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies"
+      ],
+      "summary": "Jantung monster puncak yang diawetkan dalam resonansi hidup untuk memicu Symbiotic Bond, penyedotan energi vital (Lifesteal), serta kemampuan perbaikan mandiri (Self-Repair) bagi senjata maupun zirah darah."
+    },
+    {
+      "id": "storm-heart",
+      "title": "Storm Heart",
+      "filePath": "03-Cores/Entries/Storm Heart.md",
+      "core_name": "Storm Heart",
+      "core_class": "Thermal",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "affinity": "Lightning",
+      "energy_output": 85,
+      "power_bonus": 42,
+      "volatility_delta": 18,
+      "ais_delta": 6,
+      "is_mechanical": false,
+      "trade_off": "Memicu Overheat Cooldown pasca pelepasan muatan puncak dan berbahaya bila terendam air dalam.",
+      "compatible_metals": [
+        "Orichalcum",
+        "Gold",
+        "Fulgurite-Gold",
+        "Copper",
+        "Titanium",
+        "Meteoric Iron"
+      ],
+      "tags": [
+        "core-module",
+        "thermal",
+        "lightning"
+      ],
+      "wikilinks": [
+        "Thermal Core",
+        "Gold",
+        "Orichalcum",
+        "Fulgurite-Gold",
+        "Copper",
+        "Titanium",
+        "Meteoric Iron",
+        "Storm-Caller Pike",
+        "Aether-Rail Cannon",
+        "07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah"
+      ],
+      "summary": "Generator badai petir terkompresi yang menyalurkan lonjakan voltase masif untuk mempercepat proyektil railgun menembus kecepatan suara maupun memanggil busur kilat di ujung tombak perang."
+    },
+    {
+      "id": "void-heart",
+      "title": "Void Heart",
+      "filePath": "03-Cores/Entries/Void Heart.md",
+      "core_name": "Void Heart",
+      "core_class": "Void",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "affinity": "Void",
+      "energy_output": 88,
+      "power_bonus": 44,
+      "volatility_delta": 22,
+      "ais_delta": 10,
+      "is_mechanical": false,
+      "trade_off": "Menyedot mana pemilik saat kapasitas meluap dan mematikan material organik berbasis mana di dekatnya.",
+      "compatible_metals": [
+        "Voidsteel",
+        "Silver",
+        "Meteoric Iron",
+        "Aetherium Shard"
+      ],
+      "tags": [
+        "core-module",
+        "void",
+        "anti-magic"
+      ],
+      "wikilinks": [
+        "Void Core",
+        "Voidsteel",
+        "Silver",
+        "Wiki Rune & Ukiran",
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies",
+        "Meteoric Iron",
+        "Null-Ward Grimoire Shield",
+        "Siklus Dunia & World Events",
+        "Vaelen The Fractured Null"
+      ],
+      "summary": "Inti kehampaan hitam pekat tanpa pantulan yang menghisap mantra lawan ke dalam ketiadaan, memicu efek Silence saat Perfect Guard, dan meredam Mana Backlash dari logam anti-sihir."
+    },
+    {
+      "id": "wind-crystal",
+      "title": "Wind Crystal",
+      "filePath": "03-Cores/Entries/Wind Crystal.md",
+      "core_name": "Wind Crystal",
+      "core_class": "Arcane",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "affinity": "Air",
+      "energy_output": 35,
+      "power_bonus": 16,
+      "volatility_delta": 8,
+      "ais_delta": 2,
+      "is_mechanical": false,
+      "trade_off": "Rapuh terhadap benturan tumpul berat dan kehilangan resonansi di ruang hampa.",
+      "compatible_metals": [
+        "Mythril",
+        "Silver",
+        "Titanium"
+      ],
+      "tags": [
+        "core-module",
+        "arcane",
+        "acoustic"
+      ],
+      "wikilinks": [
+        "Arcane Core",
+        "Titanium",
+        "Silver",
+        "Mythril",
+        "Resonance Violin Shatterstring",
+        "03 - Atlas Geografi & Ekosistem Bioma",
+        "Sistem Kitbashing & Kreativitas Bebas"
+      ],
+      "summary": "Kristal angin terkompresi dari puncak tebing badai yang mengamplifikasi getaran akustik, gelombang sonik, dan kelincahan ayunan bilah tipis menjadi senjata pemecah konsentrasi mantra."
+    }
+  ],
+  "gear": [
+    {
+      "id": "aegis-of-the-fallen-star",
+      "title": "Aegis of the Fallen Star",
+      "filePath": "04-Armor-and-Gear/Entries/Aegis of the Fallen Star.md",
+      "item_name": "Aegis of the Fallen Star",
+      "category": "Shield (Kite / Tower Hybrid Shield)",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Meteoric Iron",
+        "Starlight Steel"
+      ],
+      "core_used": "Kinetic Spring",
+      "traits": [
+        "Stored-Action",
+        "Astral Counter-Wave"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "shield",
+        "legendary",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Starlight Steel",
+        "Meteoric Iron",
+        "Kinetic Spring",
+        "Neutronium",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Perisai agung berlapis baja rasi Starlight Steel di bagian muka dan rangka jembatan Meteoric Iron di belakangnya. Menyerap energi benturan serangan musuh ke dalam kumparan Kinetic Spring untuk membalas dengan gelombang kejut cahaya bintang."
+    },
+    {
+      "id": "aether-lens-monocle",
+      "title": "Aether-Lens Monocle",
+      "filePath": "04-Armor-and-Gear/Entries/Aether-Lens Monocle.md",
+      "item_name": "Aether-Lens Monocle",
+      "category": "Accessory (Optic Relic)",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Starlight Steel",
+        "Silver"
+      ],
+      "core_used": "Astral Crystal",
+      "traits": [
+        "Thermal & Leyline Sight",
+        "Illusion Piercer"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "accessory",
+        "optic",
+        "rare",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Silver",
+        "Starlight Steel",
+        "Astral Crystal",
+        "Lunar Silver",
+        "Solarite",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Ekonomi & Lokasi Mining"
+      ],
+      "summary": "Monokel presisi berbingkai Silver dan tangkai mikro Starlight Steel dengan lensa asah Astral Crystal. Alat wajib bagi pandai besi ahli dan penjelajah tambang untuk membaca suhu logam, urat Leyline, serta titik lemah musuh tak kasat mata."
+    },
+    {
+      "id": "atlas-gravity-belt",
+      "title": "Atlas Gravity-Belt",
+      "filePath": "04-Armor-and-Gear/Entries/Atlas Gravity-Belt.md",
+      "item_name": "Atlas Gravity-Belt",
+      "category": "Accessory (Gravity-Anchor Belt)",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Aetherium Shard",
+        "Titanium"
+      ],
+      "core_used": "Gravity Node",
+      "traits": [
+        "Weight-Inversion",
+        "Gravity Anchor"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "accessory",
+        "belt",
+        "mitigation",
+        "mythos",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Titanium",
+        "Aetherium Shard",
+        "Gravity Node",
+        "Neutronium",
+        "Neutronium Maul World-Sinker",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Aethel-Null, The Quiet End",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Hukum Keterbatasan & Kemustahilan"
+      ],
+      "summary": "Sabuk pengimbang gravitasi berangka Titanium dengan gesper kristal Aetherium Shard dan regulator Gravity Node di punggung bawah. Aksesori mitigasi puncak yang memungkinkan manusia fana mengangkat Neutronium, berjalan tegak di Rift Fall Zone, atau melompat melintasi jurang tanpa bobot."
+    },
+    {
+      "id": "blood-oath-plate",
+      "title": "Blood-Oath Plate",
+      "filePath": "04-Armor-and-Gear/Entries/Blood-Oath Plate.md",
+      "item_name": "Blood-Oath Plate",
+      "category": "Armor (Heavy Plate)",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Bloodstone Iron",
+        "Dark Iron"
+      ],
+      "core_used": "Monster Heart",
+      "traits": [
+        "Blood-Fed / Momentum",
+        "Symbiotic Bond"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "armor",
+        "heavy",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Monster Heart",
+        "Bloodstone Iron",
+        "Dark Iron",
+        "Silver",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Zirah pelat berat merah-hitam yang bernapas seirama dengan jantung pemakainya. Digerakkan oleh Monster Heart yang berdenyut di rongga dada, zirah ini memperbaiki retakan bajanya sendiri menggunakan darah musuh yang tumpah di sekeliling medan tempur."
+    },
+    {
+      "id": "calamity-diver-suit",
+      "title": "Calamity-Diver Suit",
+      "filePath": "04-Armor-and-Gear/Entries/Calamity-Diver Suit.md",
+      "item_name": "Calamity-Diver Suit",
+      "category": "Armor (Hazard Enviro-Suit)",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Iridium",
+        "Magmaite",
+        "Froststeel"
+      ],
+      "core_used": "Anti-Rad Core",
+      "traits": [
+        "Thermodynamic Shift",
+        "Extreme Hazard Seal"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "armor",
+        "enviro-suit",
+        "mining",
+        "epic",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Iridium",
+        "Magmaite",
+        "Froststeel",
+        "Anti-Rad Core",
+        "Solarite",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Calamity Ore",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)"
+      ],
+      "summary": "Zirah selam-ekspedisi tertutup penuh berlapis Iridium dengan sirkuit pengatur suhu ganda (Magmaite untuk penghangat gletser + Froststeel untuk pendingin kaldera) dan inti penyaring Anti-Rad Core. Seragam wajib penjelajah tambang paling mematikan di benua."
+    },
+    {
+      "id": "calamity-flask",
+      "title": "Calamity-Flask",
+      "filePath": "04-Armor-and-Gear/Entries/Calamity-Flask.md",
+      "item_name": "Calamity-Flask",
+      "category": "Trap - Alchemical/Metallurgical Bomb",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Iridium",
+        "Calamity Ore"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Fragile-Nova",
+        "Aura of Ruin"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "trap",
+        "bomb",
+        "kitbashing",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Iridium",
+        "Calamity Ore",
+        "Dimensional Containment Tongs",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Tabung lempar bersegel Iridium yang di dalamnya menyimpan bubuk halus Calamity Ore bertekanan tinggi. Sekali segelnya patah saat menghantam tanah, tabung meledakkan awan entropi yang melapukkan zirah dan memicu kehancuran lokal."
+    },
+    {
+      "id": "chrono-pocket-astrolabe",
+      "title": "Chrono-Pocket Astrolabe",
+      "filePath": "04-Armor-and-Gear/Entries/Chrono-Pocket Astrolabe.md",
+      "item_name": "Chrono-Pocket Astrolabe",
+      "category": "Relic - Cosmic Temporal Instrument",
+      "rarity_tier": "Cosmic",
+      "thermal_tier": "T5",
+      "metals_used": [
+        "Chronosteel",
+        "Lunar Silver",
+        "Solarite",
+        "Primordial Ore"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Law Rewrite",
+        "Temporal Rewind",
+        "Lunar / Solar Cycle",
+        "Stored-Action"
+      ],
+      "is_unique_1_of_1": true,
+      "tags": [
+        "relic",
+        "accessory",
+        "cosmic",
+        "1-of-1",
+        "anomaly",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Konsep Game Engine",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Solarite",
+        "Lunar Silver",
+        "Chronosteel",
+        "Primordial Ore",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Dimensional Containment Tongs",
+        "Resonance Signet Harmony",
+        "Ensiklopedia Item Dunia (Canonical Catalog)"
+      ],
+      "summary": "Chrono-Pocket Astrolabe terikat Hukum Tunggal (1-of-1) Mutlak dan Finality Lock (Konsep Game Engine & Hukum Keterbatasan & Kemustahilan). Hanya 1 (satu) astrolab kosmik ini yang boleh eksis di seluruh garis waktu dunia; keberadaannya tercatat abadi di World Singularity Registry."
+    },
+    {
+      "id": "copper-coil-brigandine",
+      "title": "Copper-Coil Brigandine",
+      "filePath": "04-Armor-and-Gear/Entries/Copper-Coil Brigandine.md",
+      "item_name": "Copper-Coil Brigandine",
+      "category": "Armor (Light-Medium Brigandine)",
+      "rarity_tier": "Normal",
+      "thermal_tier": "T1",
+      "metals_used": [
+        "Copper",
+        "Iron"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Static Grounding",
+        "Budget Modularity"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "armor",
+        "normal",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Iron",
+        "Copper",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Sistem Ekonomi & Lokasi Mining"
+      ],
+      "summary": "Rompi zirah berlapis pelat kecil Iron yang dijahit ke kulit tebal dan dirajut dengan kawat spiral Copper untuk mengalirkan sambaran listrik liar langsung ke tanah. Zirah kerja standar bagi penambang Bukit Petir dan petualang pemula."
+    },
+    {
+      "id": "dimensional-containment-tongs",
+      "title": "Dimensional Containment Tongs",
+      "filePath": "04-Armor-and-Gear/Entries/Dimensional Containment Tongs.md",
+      "item_name": "Dimensional Containment Tongs",
+      "category": "Tool - Craftsman / Blacksmithing",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Iridium",
+        "Froststeel"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Thermal Shock Buffer",
+        "Safe Manipulation"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "tool",
+        "craftsman",
+        "blacksmith",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Iridium",
+        "Froststeel",
+        "Solarite",
+        "Nebulite",
+        "Calamity Ore",
+        "Voidsteel",
+        "Chronosteel",
+        "Primordial Ore",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Penjepit tempa berisolasi ganda sepanjang satu lengan yang menjadi syarat wajib setiap bengkel kelas T4–T5. Rahang Iridium-nya menahan panas fusi dan korosi, sementara saluran pendingin Froststeel di gagangnya melindungi tangan pandai besi dari rambatan suhu ekstrem."
+    },
+    {
+      "id": "gale-runner-hauberk",
+      "title": "Gale-Runner Hauberk",
+      "filePath": "04-Armor-and-Gear/Entries/Gale-Runner Hauberk.md",
+      "item_name": "Gale-Runner Hauberk",
+      "category": "Armor (Light Chainmail Hauberk)",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Mythril",
+        "Titanium"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Singing Mail",
+        "Featherweight Mobility"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "armor",
+        "light",
+        "rare",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Mythril",
+        "Titanium",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Baju zirah rantai halus tenunan Mythril yang diperkuat pelat bahu dan dada tipis Titanium. Bobotnya seringan jubah kain, nyaris tanpa suara gesekan logam, dan menjadi pilihan favorit para Scout, Spellsword, serta pemburu cepat di dataran berangin."
+    },
+    {
+      "id": "grandmaster-s-tuning-hammer",
+      "title": "Grandmaster's Tuning-Hammer",
+      "filePath": "04-Armor-and-Gear/Entries/Grandmaster's Tuning-Hammer.md",
+      "item_name": "Grandmaster's Tuning-Hammer",
+      "category": "Tool - Craftsman / Harmonic Hammer",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Mythril",
+        "Iron"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Acoustic Crystal Sensing",
+        "Volatility Dampener"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "tool",
+        "craftsman",
+        "blacksmith",
+        "rare",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Iron",
+        "Mythril",
+        "Neutronium",
+        "Voidsteel",
+        "Chronosteel",
+        "Sistem Kompleksitas Metalurgi",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)"
+      ],
+      "summary": "Palu tempa legendaris para pandai besi ahli: berinti kepala kokoh Iron yang dibalut selubung resonansi Mythril terkalibrasi. Setiap dentuman di atas landasan mengeluarkan nada bening yang langsung memberi tahu pandai besi apakah kisi logam sedang harmonis atau hampir retak menjadi Slag."
+    },
+    {
+      "id": "gravity-caltrops",
+      "title": "Gravity-Caltrops",
+      "filePath": "04-Armor-and-Gear/Entries/Gravity-Caltrops.md",
+      "item_name": "Gravity-Caltrops",
+      "category": "Trap - Tactical Container/Snare",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Tungsten",
+        "Aetherium Shard"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Weight-Inversion",
+        "Gravity Snare"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "trap",
+        "tactical",
+        "kitbashing",
+        "epic",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Tungsten",
+        "Aetherium Shard",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Neutronium",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Sekantong ranjau berduri empat sisi dari Tungsten super-padat yang pangkalnya dipasangi serpihan mikro Aetherium Shard. Ringan saat ditebar di jalur musuh, lalu langsung mengaktifkan tarikan gravitasi lokal begitu terinjak."
+    },
+    {
+      "id": "juggernaut-plate-colossus",
+      "title": "Juggernaut-Plate Colossus",
+      "filePath": "04-Armor-and-Gear/Entries/Juggernaut-Plate Colossus.md",
+      "item_name": "Juggernaut-Plate Colossus",
+      "category": "Armor (Hydraulic Juggernaut-Plate)",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Adamantite",
+        "Tungsten"
+      ],
+      "core_used": "Aether Turbine",
+      "traits": [
+        "Unbreakable Fortress",
+        "Hydraulic Weight-Offset"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "armor",
+        "heavy",
+        "exoskeleton",
+        "mythos",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Adamantite",
+        "Tungsten",
+        "Aether Turbine",
+        "Bunker-Buster Piledriver",
+        "Neutronium Maul World-Sinker",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Rune-Tipped Adamantite Drill",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)"
+      ],
+      "summary": "Zirah pelat raksasa setinggi dua setengah meter dari paduan benteng Adamantite dan Tungsten yang digerakkan oleh tekanan Aether Turbine. Sebuah benteng berjalan hidup yang nyaris kebal terhadap segala bentuk serangan fisik konvensional."
+    },
+    {
+      "id": "null-ward-grimoire-shield",
+      "title": "Null-Ward Grimoire Shield",
+      "filePath": "04-Armor-and-Gear/Entries/Null-Ward Grimoire Shield.md",
+      "item_name": "Null-Ward Grimoire Shield",
+      "category": "Shield - Off-Hand Grimoire Case",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Voidsteel",
+        "Silver"
+      ],
+      "core_used": "Void Heart",
+      "traits": [
+        "Spell Erasure",
+        "Anti-Backlash Seal"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "shield",
+        "off-hand",
+        "anti-magic",
+        "legendary",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Voidsteel",
+        "Silver",
+        "Void Heart",
+        "Neutronium",
+        "Adamantite",
+        "Dimensional Containment Tongs",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Perisai kotak kitab sihir hitam-perak yang permukaannya dilapisi Voidsteel dan dibingkai segel Silver. Menelan mantra lawan menjadi ketiadaan lewat tarikan Void Heart sambil melindungi grimoire dan lengan pemakainya dari efek balik sihir."
+    },
+    {
+      "id": "orbital-guard-plates-halo",
+      "title": "Orbital Guard-Plates Halo",
+      "filePath": "04-Armor-and-Gear/Entries/Orbital Guard-Plates Halo.md",
+      "item_name": "Orbital Guard-Plates Halo",
+      "category": "Shield - Orbital Off-Hand",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Meteoric Iron",
+        "Aetherium Shard"
+      ],
+      "core_used": "Magnetic Coil",
+      "traits": [
+        "Spatial-Tether",
+        "Autonomous Orbit"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "shield",
+        "orbital",
+        "legendary",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Meteoric Iron",
+        "Aetherium Shard",
+        "Magnetic Coil",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Lima pelat perisai segi enam dari Meteoric Iron bertatahkan Aetherium Shard yang mengorbit bahu pengguna bagai lingkaran cahaya (Halo). Digerakkan oleh induksi Magnetic Coil, perisai ini meluncur otonom menghadang serangan dari segala sudut sementara kedua tangan pengguna tetap bebas."
+    },
+    {
+      "id": "phase-shift-mantle",
+      "title": "Phase-Shift Mantle",
+      "filePath": "04-Armor-and-Gear/Entries/Phase-Shift Mantle.md",
+      "item_name": "Phase-Shift Mantle",
+      "category": "Armor (Spatial-Temporal Mantle)",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Lunar Silver",
+        "Chronosteel"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Echo / Afterimage",
+        "Lunar / Solar Cycle"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "armor",
+        "mantle",
+        "mythos",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Lunar Silver",
+        "Chronosteel",
+        "Solarite",
+        "Dimensional Containment Tongs",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Library Sifat & Perilaku (Trait Matrix)"
+      ],
+      "summary": "Mantel zirah bahu-dan-jubah pucat berkilau perak-perunggu yang tepiannya selalu tampak bergeser sepersekian detik dari tubuh pemakainya. Memadukan manipulasi persepsi Lunar Silver dengan serpihan halus Chronosteel untuk menghindari serangan fatal melintasi celah waktu."
+    },
+    {
+      "id": "portable-forge-cube",
+      "title": "Portable Forge-Cube",
+      "filePath": "04-Armor-and-Gear/Entries/Portable Forge-Cube.md",
+      "item_name": "Portable Forge-Cube",
+      "category": "Tool - Mobile Forge / Containment Artifact",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Orichalcum",
+        "Adamantite"
+      ],
+      "core_used": "Dragon Stone",
+      "traits": [
+        "Pocket Crucible",
+        "Field Reforging"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "tool",
+        "forge",
+        "mythos",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Adamantite",
+        "Orichalcum",
+        "Dragon Stone",
+        "Magmaite",
+        "Bloodstone Iron",
+        "Neutronium",
+        "Voidsteel",
+        "Chronosteel",
+        "Primordial Ore",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Flowchart & Core Loop"
+      ],
+      "summary": "Kubus mekanis seukuran genggaman tangan dari Adamantite dan Orichalcum yang di intinya bersemayam bara abadi Dragon Stone. Ketika diletakkan di tanah dan dibuka, kubus ini mengembang menjadi bengkel tempa lapangan lengkap hingga kapasitas T4!"
+    },
+    {
+      "id": "purifier-s-silver-signet",
+      "title": "Purifier's Silver Signet",
+      "filePath": "04-Armor-and-Gear/Entries/Purifier's Silver Signet.md",
+      "item_name": "Purifier's Silver Signet",
+      "category": "Accessory (Purification Ring)",
+      "rarity_tier": "Rare",
+      "thermal_tier": "T2",
+      "metals_used": [
+        "Silver",
+        "Iridium"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Curse & Toxin Ward",
+        "Corrosion Immunity"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "accessory",
+        "ring",
+        "mitigation",
+        "rare",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Silver",
+        "Iridium",
+        "Dark Iron",
+        "Calamity Ore",
+        "Sanguine Spine-Whip",
+        "Bloodstone Iron",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Sistem Ekonomi & Lokasi Mining"
+      ],
+      "summary": "Cincin meterai perak-putih sederhana yang tidak pernah menghitam oleh racun, asam, maupun aura kuburan. Memadukan kemurnian suci Silver dengan perisai kimia abadi Iridium untuk melindungi pemburu monster dan penambang gua gelap dari kutukan pasif."
+    },
+    {
+      "id": "resonance-signet-harmony",
+      "title": "Resonance Signet Harmony",
+      "filePath": "04-Armor-and-Gear/Entries/Resonance Signet Harmony.md",
+      "item_name": "Resonance Signet Harmony",
+      "category": "Accessory (Signet Ring)",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Gold",
+        "Orichalcum"
+      ],
+      "core_used": "Dual Polarity Core",
+      "traits": [
+        "Polarity Harmonizer",
+        "Backlash Dampener"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "accessory",
+        "ring",
+        "mitigation",
+        "legendary",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Gold",
+        "Orichalcum",
+        "Dual Polarity Core",
+        "Aetherium Shard",
+        "Primordial Ore",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Cincin meterai emas-tembaga berpijar dari paduan Imperial Orichalcum (Gold + Orichalcum) yang memeluk permata berputar Dual Polarity Core. Artefak penyeimbang utama bagi Enchanter, Master Blacksmith, dan pengguna senjata ber-elemen ganda."
+    },
+    {
+      "id": "rune-tipped-adamantite-drill",
+      "title": "Rune-Tipped Adamantite Drill",
+      "filePath": "04-Armor-and-Gear/Entries/Rune-Tipped Adamantite Drill.md",
+      "item_name": "Rune-Tipped Adamantite Drill",
+      "category": "Tool - Mining / Heavy Extraction",
+      "rarity_tier": "Legendary",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Adamantite",
+        "Titanium"
+      ],
+      "core_used": "Aether Turbine",
+      "traits": [
+        "Mantle Piercer",
+        "Precision Ore Yield"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "tool",
+        "mining",
+        "legendary",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Aether Turbine",
+        "Adamantite",
+        "Titanium",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Tungsten",
+        "Iridium",
+        "Wiki Armor & Gear - Master Index",
+        "Ensiklopedia Item Dunia (Canonical Catalog)"
+      ],
+      "summary": "Bor tambang putar bertenaga Aether Turbine dengan mata spiral Adamantite dan rangka ringan Titanium. Kunci pembuka ekspedisi tambang terdalam—sanggup memotong batuan perbatasan mantel bumi dan cangkang kawah meteorit purba tanpa patah."
+    },
+    {
+      "id": "star-forge-exoskeleton",
+      "title": "Star-Forge Exoskeleton",
+      "filePath": "04-Armor-and-Gear/Entries/Star-Forge Exoskeleton.md",
+      "item_name": "Star-Forge Exoskeleton",
+      "category": "Armor (Powered Exoskeleton)",
+      "rarity_tier": "Mythos",
+      "thermal_tier": "T4",
+      "metals_used": [
+        "Starlight Steel",
+        "Orichalcum"
+      ],
+      "core_used": "Aether Turbine",
+      "traits": [
+        "Overdrive Harness",
+        "Astral Amplification"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "armor",
+        "exoskeleton",
+        "mythos",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Aether Turbine",
+        "Starlight Steel",
+        "Orichalcum",
+        "Tungsten",
+        "Adamantite",
+        "Neutronium Maul World-Sinker",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index",
+        "Sistem Kompleksitas Metalurgi"
+      ],
+      "summary": "Rangka eksoskeleton tempur-dan-bengkel berwarna perak-emas yang ditenagai turbin ganda Aether Turbine di punggungnya. Dirancang agar pemakainya mampu mengayunkan senjata ekstrem maupun memalu logam T4–T5 dengan kekuatan otot yang dilipatgandakan energi bintang."
+    },
+    {
+      "id": "whispering-umbrella-monsoon",
+      "title": "Whispering Umbrella Monsoon",
+      "filePath": "04-Armor-and-Gear/Entries/Whispering Umbrella Monsoon.md",
+      "item_name": "Whispering Umbrella Monsoon",
+      "category": "Exotic Gear - Everyday & Aesthetic (Shield-Parasol)",
+      "rarity_tier": "Epic",
+      "thermal_tier": "T3",
+      "metals_used": [
+        "Iridium",
+        "Titanium",
+        "Silver"
+      ],
+      "core_used": "None",
+      "traits": [
+        "Folding Aegis Canopy",
+        "Mirror Deflection"
+      ],
+      "is_unique_1_of_1": false,
+      "tags": [
+        "exotic-gear",
+        "shield",
+        "kitbashing",
+        "everyday",
+        "epic",
+        "wave-1",
+        "canonical"
+      ],
+      "wikilinks": [
+        "Titanium",
+        "Iridium",
+        "Silver",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Ensiklopedia Item Dunia (Canonical Catalog)",
+        "Wiki Armor & Gear - Master Index"
+      ],
+      "summary": "Payung bangsawan perak-kelabu yang di balik siluet anggunnya menyembunyikan perisai anti-asam dan tombak tusuk cepat. Tulang rusuk Titanium-nya mekar seketika menjadi kanopi Iridium tahan korosi berpelapis reflektor Silver yang berbisik pelan setiap kali membelokkan hujan panah atau mantra."
+    }
+  ],
+  "organicMaterials": [
+    {
+      "id": "wiki-fauna-bagian-monster",
+      "title": "Wiki Fauna & Bagian Monster",
+      "filePath": "11-Organic-Materials/Wiki Fauna & Bagian Monster.md",
+      "category": "Organic Materials",
+      "total_entries": 6,
+      "tags": [
+        "organic",
+        "fauna",
+        "monster-parts",
+        "armor-lining",
+        "master-index"
+      ],
+      "wikilinks": [
+        "Wiki Armor & Gear - Master Index",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Copper-Coil Brigandine",
+        "Iron",
+        "Copper",
+        "Titanium",
+        "Mythril",
+        "Silver",
+        "Dark Iron",
+        "Clockwork Prosthetic Arm Valkyrie",
+        "Orichalcum",
+        "Tungsten",
+        "Froststeel",
+        "Calamity-Diver Suit",
+        "Magmaite",
+        "Iridium",
+        "Resonance Violin Shatterstring",
+        "Bunker-Buster Piledriver",
+        "Portable Forge-Cube",
+        "Adamantite",
+        "Solarite",
+        "Lunar Silver",
+        "Voidsteel",
+        "Sistem NPC Customer & Order Bengkel",
+        "Faksi & Wilayah Dunia",
+        "Wiki Flora & Kayu Fantasi",
+        "Wiki Material Manusia & Tabu",
+        "Template - Organic Material",
+        "Konsep Game Engine",
+        "00-START-HERE"
+      ],
+      "summary": "Di dalam Sistem Armor Modular 3 Lapisan (Wiki Armor & Gear - Master Index) maupun Freeform Kitbashing (Sistem Kitbashing & Kreativitas Bebas), bagian tubuh monster berburu menyediakan fleksibilitas, lapisan dalam (Under-Weave), isolasi panas/tekanan ekstrem, serta aura predator yang tidak dimiliki oleh logam murni."
+    },
+    {
+      "id": "wiki-flora-kayu-fantasi",
+      "title": "Wiki Flora & Kayu Fantasi",
+      "filePath": "11-Organic-Materials/Wiki Flora & Kayu Fantasi.md",
+      "category": "Organic Materials",
+      "total_entries": 5,
+      "tags": [
+        "organic",
+        "flora",
+        "wood",
+        "fuel",
+        "master-index"
+      ],
+      "wikilinks": [
+        "Wiki Logam - Master Index",
+        "Iron",
+        "Tungsten",
+        "Adamantite",
+        "Magmaite",
+        "Orichalcum",
+        "Dark Iron",
+        "Froststeel",
+        "Mythril",
+        "Copper",
+        "Gold",
+        "Silver",
+        "Frostbite Katana Yukikaze",
+        "Lunar Silver",
+        "Iridium",
+        "Solarite",
+        "Starlight Steel",
+        "Primordial Ore",
+        "Voidsteel",
+        "Calamity Ore",
+        "Faksi & Wilayah Dunia",
+        "Wiki Katalis & Media Pendingin",
+        "Wiki Fauna & Bagian Monster",
+        "Wiki Material Manusia & Tabu",
+        "Template - Organic Material",
+        "Konsep Game Engine",
+        "00-START-HERE"
+      ],
+      "summary": "Pedang tanpa gagang hanyalah potongan baja berbahaya, dan tungku tanpa bahan bakar yang tepat takkan pernah mencapai suhu T3. Flora & Kayu Fantasi melengkapi logam di 01-Metals/ (Wiki Logam - Master Index) sebagai gagang penahan getaran, lengan busur elastis, lilitan penghantar mana, hingga bahan bakar tungku berenergi tinggi."
+    },
+    {
+      "id": "wiki-material-manusia-tabu",
+      "title": "Wiki Material Manusia & Tabu",
+      "filePath": "11-Organic-Materials/Wiki Material Manusia & Tabu.md",
+      "category": "Organic Materials",
+      "total_entries": 4,
+      "tags": [
+        "organic",
+        "taboo",
+        "soul-link",
+        "ego",
+        "morality",
+        "master-index"
+      ],
+      "wikilinks": [
+        "Library Sifat & Perilaku (Trait Matrix)",
+        "Wiki Enchantment & Soul-Infusion",
+        "Faksi & Wilayah Dunia",
+        "Bloodstone Iron",
+        "Iron",
+        "Gold",
+        "Silver",
+        "Mythril",
+        "Lunar Silver",
+        "Orichalcum",
+        "Starlight Steel",
+        "Voidsteel",
+        "Calamity Ore",
+        "Dark Iron",
+        "Wiki Flora & Kayu Fantasi",
+        "Wiki Fauna & Bagian Monster",
+        "Template - Organic Material",
+        "Konsep Game Engine",
+        "00-START-HERE"
+      ],
+      "summary": "Di puncak seni pandai besi, beberapa pengrajin melampaui logam, kayu, dan tulang monster—mereka menyentuh darah, relik tubuh, abu pahlawan, hingga pecahan jiwa. Material-material ini membuka jalur pintas menuju Soul-Link dan *kebangkitan Ego (Library Sifat & Perilaku (Trait Matrix) & Wiki Enchantment & Soul-Infusion), tetapi membawa konsekuensi moral dan politik berat* di hadapan 5 faksi pada Faksi & Wilayah Dunia."
+    }
+  ],
+  "enchantmentsAndCatalysts": [
+    {
+      "id": "wiki-enchantment-soul-infusion",
+      "title": "Wiki Enchantment & Soul-Infusion",
+      "filePath": "07-Enchantments-and-Catalysts/Wiki Enchantment & Soul-Infusion.md",
+      "category": "Enchantments & Catalysts",
+      "total_entries": 7,
+      "tags": [
+        "enchantments",
+        "soul-infusion",
+        "traits",
+        "constraints",
+        "master-index"
+      ],
+      "wikilinks": [
+        "Flowchart & Core Loop",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Iron",
+        "Adamantite",
+        "Aegis of the Fallen Star",
+        "Juggernaut-Plate Colossus",
+        "Solarite",
+        "Lunar Silver",
+        "Mythril",
+        "Crescent Moon-Chakram",
+        "Phase-Shift Mantle",
+        "Orichalcum",
+        "Tungsten",
+        "Clockwork Prosthetic Arm Valkyrie",
+        "Aether-Rail Cannon",
+        "Starlight Steel",
+        "Resonance Violin Shatterstring",
+        "Bloodstone Iron",
+        "Nebulite",
+        "Dark Iron",
+        "Ripper Gear-Cleaver",
+        "Chrono-Pocket Astrolabe",
+        "Calamity Ore",
+        "Calamity Censer-Flail",
+        "Sanguine Spine-Whip",
+        "Voidsteel",
+        "Chronosteel",
+        "Primordial Ore",
+        "Aethel-Null, The Quiet End",
+        "Tuning-Fork Lance Silent Bell",
+        "Primordial-Forged Claymore Genesis",
+        "Wiki Katalis & Media Pendingin",
+        "Wiki Rune & Ukiran",
+        "Library Sifat & Perilaku (Trait Matrix)",
+        "Template - Enchantment or Catalyst",
+        "00-START-HERE"
+      ],
+      "summary": "Jika Katalis membentuk tulang logam dan Rune mengukir pembuluh mananya, maka Enchantment & Soul-Infusion (Fase 4 pada Flowchart & Core Loop) adalah proses menanamkan kehendak, memori, atau hukum konseptual ke dalam senjata maupun zirah jadi. Semakin dahsyat efek sebuah Infusion, semakin berat pula harga yang wajib dibayar sesuai Hukum Keterbatasan & Kemustahilan."
+    },
+    {
+      "id": "wiki-katalis-media-pendingin",
+      "title": "Wiki Katalis & Media Pendingin",
+      "filePath": "07-Enchantments-and-Catalysts/Wiki Katalis & Media Pendingin.md",
+      "category": "Enchantments & Catalysts",
+      "total_entries": 8,
+      "tags": [
+        "catalysts",
+        "flux",
+        "quench",
+        "metallurgy",
+        "master-index"
+      ],
+      "wikilinks": [
+        "Sistem Kompleksitas Metalurgi",
+        "Flowchart & Core Loop",
+        "Iron",
+        "Copper",
+        "Silver",
+        "Titanium",
+        "Magmaite",
+        "Solarite",
+        "Tungsten",
+        "Froststeel",
+        "Lunar Silver",
+        "Mythril",
+        "Orichalcum",
+        "Adamantite",
+        "Bloodstone Iron",
+        "Meteoric Iron",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Gold",
+        "Iridium",
+        "Voidsteel",
+        "Dark Iron",
+        "Calamity Ore",
+        "Chronosteel",
+        "Starlight Steel",
+        "Aetherium Shard",
+        "Nebulite",
+        "Primordial Ore",
+        "Neutronium",
+        "Dimensional Containment Tongs",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Wiki Rune & Ukiran",
+        "Wiki Enchantment & Soul-Infusion",
+        "Template - Enchantment or Catalyst",
+        "Wiki Logam - Master Index",
+        "00-START-HERE"
+      ],
+      "summary": "Di dalam Sistem Kompleksitas Metalurgi, logam tidak ditempa dalam ruang hampa. Flux (ditaburkan saat peleburan/alloying di kuali) dan Media Pendingin / Quench (cairan atau ruang tempat logam panas dicelupkan pasca-tempa) menentukan apakah paduan berbahaya akan berakhir menjadi Shattered / Slag atau lahir sebagai mahakarya Standard / Anomaly Alloy."
+    },
+    {
+      "id": "wiki-rune-ukiran",
+      "title": "Wiki Rune & Ukiran",
+      "filePath": "07-Enchantments-and-Catalysts/Wiki Rune & Ukiran.md",
+      "category": "Enchantments & Catalysts",
+      "total_entries": 10,
+      "tags": [
+        "runes",
+        "carving",
+        "mana-conductivity",
+        "metallurgy",
+        "master-index"
+      ],
+      "wikilinks": [
+        "Sistem Kompleksitas Metalurgi",
+        "Voidsteel",
+        "Iron",
+        "Tungsten",
+        "Copper",
+        "Gold",
+        "Gilded Militia-Blade",
+        "Titanium",
+        "Adamantite",
+        "Iridium",
+        "Neutronium",
+        "Dark Iron",
+        "Magmaite",
+        "Meteoric Iron",
+        "Silver",
+        "Froststeel",
+        "Bloodstone Iron",
+        "Mythril",
+        "Orichalcum",
+        "Starlight Steel",
+        "Calamity Ore",
+        "Lunar Silver",
+        "Solarite",
+        "Aetherium Shard",
+        "Nebulite",
+        "Chronosteel",
+        "Primordial Ore",
+        "Tuning-Fork Lance Silent Bell",
+        "Wiki Katalis & Media Pendingin",
+        "Wiki Enchantment & Soul-Infusion",
+        "Template - Enchantment or Catalyst",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Wiki Logam - Master Index",
+        "Flowchart & Core Loop",
+        "00-START-HERE"
+      ],
+      "summary": "Rune adalah ukiran geometris mikroskopis yang dipahat langsung ke dalam permukaan atau tulang punggung logam pasca-quenching. Berbeda dengan Soul-Infusion yang bersifat hidup, Rune bekerja bagaikan sirkuit sirkulasi mana permanen yang sepenuhnya tunduk pada Mana Conductivity (E–EX) dan polaritas logam (Sistem Kompleksitas Metalurgi)."
+    }
+  ],
+  "legendaryNpcs": [
+    {
+      "id": "borin-anvil-heart-kael",
+      "title": "Borin Anvil-Heart Kael",
+      "filePath": "10-World-and-NPCs/Legendary-NPCs/Borin Anvil-Heart Kael.md",
+      "npc_name": "Borin Anvil-Heart Kael",
+      "race": "Manusia (The Tempered)",
+      "level": 68,
+      "rank": "Grandmaster",
+      "specialization": [
+        "Pyro-Metallurgist",
+        "Armorsmith & Hazard-Tailor",
+        "Defect-Alchemist (Kintsugi)"
+      ],
+      "guild_or_location": "Republik Ferrum (Ironhearth Hold) — The Ironbound Guild",
+      "signature_creation": "[[Gilded Militia-Blade]] (Apex +99) & [[Juggernaut-Plate Colossus]]",
+      "max_thermal_tier": "T4",
+      "forging_quirk": "Menutup mata pada tiga pukulan terakhir untuk mendengar ingatan besi, dan menolak membuang senjata retak—selalu menambalnya dengan urat emas Kintsugi.",
+      "tags": [
+        "npc",
+        "blacksmith",
+        "legendary-npc",
+        "human",
+        "ironbound-guild"
+      ],
+      "wikilinks": [
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies",
+        "Hierarki & Spesialisasi Penempa",
+        "Sistem Leveling & Spesialisasi Langka",
+        "05 - Peta Makro, Kota Besar, & Jalur Dagang",
+        "Gilded Militia-Blade",
+        "Grandmaster's Tuning-Hammer",
+        "Juggernaut-Plate Colossus",
+        "Iron",
+        "Gold",
+        "The Forge Constellation (Passive Web)",
+        "Adamantite",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Nerissa of the Atoll",
+        "Iridium",
+        "Magnar Iron-Lung",
+        "Unit-00 The Clockwork Heretic",
+        "Titanium",
+        "Tungsten",
+        "Wiki Katalis & Media Pendingin",
+        "09 - Tokoh Legendaris & Dewa Tempa",
+        "00-START-HERE"
+      ],
+      "summary": "\"Besi tidak pernah berkhianat bila kau mau mendengarnya. Dan bila ia retak di tengah badai, jangan buang ia ke tempat sampah—tuangkan emas ke lukanya agar dunia melihat bagaimana kekuatan bertahan hidup.\""
+    },
+    {
+      "id": "lyraen-of-the-spire",
+      "title": "Lyraen of the Spire",
+      "filePath": "10-World-and-NPCs/Legendary-NPCs/Lyraen of the Spire.md",
+      "npc_name": "Lyraen of the Spire",
+      "race": "Aethel-Born (The Ley-Veined)",
+      "level": 89,
+      "rank": "Mythic-Smith",
+      "specialization": [
+        "Runesmith & Soul-Binder",
+        "Ego-Whisperer"
+      ],
+      "guild_or_location": "Konklaf Aethel (Aethel-Spire) — The Leyline Conclave",
+      "signature_creation": "[[Aether-Rail Cannon]] & [[Resonance Signet Harmony]]",
+      "max_thermal_tier": "T4",
+      "forging_quirk": "Hanya mau menyentuh alat berbalut sutra Ley-Silk Vine dan langsung mengusir tamu yang membawa setitik pun residu Voidsteel atau Calamity Ore.",
+      "tags": [
+        "npc",
+        "blacksmith",
+        "legendary-npc",
+        "aethel-born",
+        "leyline-conclave"
+      ],
+      "wikilinks": [
+        "Fulgurite-Gold",
+        "Mythril",
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies",
+        "Hierarki & Spesialisasi Penempa",
+        "Sistem Leveling & Spesialisasi Langka",
+        "05 - Peta Makro, Kota Besar, & Jalur Dagang",
+        "Aether-Rail Cannon",
+        "Resonance Signet Harmony",
+        "Resonance Violin Shatterstring",
+        "Voidsteel",
+        "Calamity Ore",
+        "Blueprint - The Forge Constellation App",
+        "Gold",
+        "Sistem Ekonomi & Lokasi Mining",
+        "Magmaite",
+        "Froststeel",
+        "Magnar Iron-Lung",
+        "Adamantite",
+        "Nerissa of the Atoll",
+        "Orichalcum",
+        "Vaelen The Fractured Null",
+        "Starlight Steel",
+        "09 - Tokoh Legendaris & Dewa Tempa",
+        "Wiki Rune & Ukiran",
+        "Wiki Enchantment & Soul-Infusion",
+        "00-START-HERE"
+      ],
+      "summary": "\"Sebilah baja tanpa ukiran rune hanyalah tongkat tumpul yang mengilap. Ketika Fulgurite-Gold menyanyi di atas Mythril dan sebuah Ego terbangun di dalamnya, barulah sebuah senjata layak disebut seni.\""
+    },
+    {
+      "id": "magnar-iron-lung",
+      "title": "Magnar Iron-Lung",
+      "filePath": "10-World-and-NPCs/Legendary-NPCs/Magnar Iron-Lung.md",
+      "npc_name": "Magnar Iron-Lung",
+      "race": "Ferrok-Kin (The Iron-Lunged)",
+      "level": 86,
+      "rank": "Mythic-Smith",
+      "specialization": [
+        "Pyro-Metallurgist",
+        "Armorsmith & Hazard-Tailor"
+      ],
+      "guild_or_location": "Val-Karos (Val-Anvil) — The Sovereign Courts",
+      "signature_creation": "[[Bunker-Buster Piledriver]] & [[Portable Forge-Cube]]",
+      "max_thermal_tier": "T4",
+      "forging_quirk": "Menyeduh bara Magmaite di cawan tungsten di sisi landasannya dan menolak keras segala bentuk engsel rapuh atau eksperimen Kitbashing mekanis.",
+      "tags": [
+        "npc",
+        "blacksmith",
+        "legendary-npc",
+        "ferrok-kin",
+        "sovereign-courts"
+      ],
+      "wikilinks": [
+        "Tungsten",
+        "Adamantite",
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies",
+        "Hierarki & Spesialisasi Penempa",
+        "Faksi & Wilayah Dunia",
+        "Bunker-Buster Piledriver",
+        "Portable Forge-Cube",
+        "Blueprint - The Forge Constellation App",
+        "Wiki Material Manusia & Tabu",
+        "Unit-00 The Clockwork Heretic",
+        "Lyraen of the Spire",
+        "Orichalcum",
+        "Fulgurite-Gold",
+        "Nerissa of the Atoll",
+        "Thalassite",
+        "Magmaite",
+        "09 - Tokoh Legendaris & Dewa Tempa",
+        "00-START-HERE"
+      ],
+      "summary": "\"Roda gigi adalah mainan bagi mereka yang tangannya terlalu lemah untuk memalu baja sejati. Beri aku Tungsten, Adamantite, dan api gunung—maka seluruh istana akan berdiri seribu tahun tanpa satu pun sekrup.\""
+    },
+    {
+      "id": "nerissa-of-the-atoll",
+      "title": "Nerissa of the Atoll",
+      "filePath": "10-World-and-NPCs/Legendary-NPCs/Nerissa of the Atoll.md",
+      "npc_name": "Nerissa of the Atoll",
+      "race": "Pelagian (The Tide-Forged)",
+      "level": 82,
+      "rank": "Mythic-Smith",
+      "specialization": [
+        "Armorsmith & Hazard-Tailor",
+        "Pyro-Metallurgist (Hydrostatic)"
+      ],
+      "guild_or_location": "Atol Tulang Leviathan — Ekspedisi Maritim & Pelabuhan Luar",
+      "signature_creation": "[[Calamity-Diver Suit]] (Edisi Palung) & Mahakarya [[Thalassite]] / [[Pelagium]]",
+      "max_thermal_tier": "T5",
+      "forging_quirk": "Tidak pernah menyalakan tungku api terbuka di bengkel daratnya; seluruh proses pemadatan dilakukan di kolam bertekanan garam atau langsung di cerobong The Abyssal Forge-Trench.",
+      "tags": [
+        "npc",
+        "blacksmith",
+        "legendary-npc",
+        "pelagian",
+        "maritime"
+      ],
+      "wikilinks": [
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies",
+        "Hierarki & Spesialisasi Penempa",
+        "07 - Kepulauan, Keajaiban Alam, & Samudra Tak Terjamah",
+        "Calamity-Diver Suit",
+        "Iridium",
+        "Thalassite",
+        "Pelagium",
+        "Wiki Fauna & Bagian Monster",
+        "Primordial Weapons - The Unforged",
+        "Lyraen of the Spire",
+        "Borin Anvil-Heart Kael",
+        "Fulgurite-Gold",
+        "Orichalcum",
+        "Adamantite",
+        "Magnar Iron-Lung",
+        "Vaelen The Fractured Null",
+        "Froststeel",
+        "09 - Tokoh Legendaris & Dewa Tempa",
+        "00-START-HERE"
+      ],
+      "summary": "\"Orang daratan percaya hanya api yang sanggup menundukkan logam. Bawalah bajamu ke dasar palung di mana lautan menekan sepuluh ribu ton per jengkal—maka kau akan belajar tentang palu yang tak pernah terlihat.\""
+    },
+    {
+      "id": "unit-00-the-clockwork-heretic",
+      "title": "Unit-00 The Clockwork Heretic",
+      "filePath": "10-World-and-NPCs/Legendary-NPCs/Unit-00 The Clockwork Heretic.md",
+      "npc_name": "Unit-00 The Clockwork Heretic",
+      "race": "Kineti-Construct (The Self-Forged)",
+      "level": 70,
+      "rank": "Grandmaster",
+      "specialization": [
+        "Kinetic Artificer",
+        "Calamity-Tamer"
+      ],
+      "guild_or_location": "Kawah Hitam (Cinder-Rim Outpost) — The Crater Scavengers",
+      "signature_creation": "[[Clockwork Prosthetic Arm Valkyrie]], [[Orbiting Coffin Gravedigger]] & [[Calamity-Flask]]",
+      "max_thermal_tier": "T4",
+      "forging_quirk": "Sering mencopot lengan kirinya sendiri untuk dijadikan landasan darurat (Body-as-Anvil) dan berbicara dengan satuan milidetik serta rasio torsi pegas.",
+      "tags": [
+        "npc",
+        "blacksmith",
+        "legendary-npc",
+        "kineti-construct",
+        "crater-scavengers"
+      ],
+      "wikilinks": [
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies",
+        "Sistem Leveling & Spesialisasi Langka",
+        "Iridium",
+        "Clockwork Prosthetic Arm Valkyrie",
+        "Orbiting Coffin Gravedigger",
+        "Switch-Glaive Pendulum",
+        "Calamity-Flask",
+        "Sistem Kitbashing & Kreativitas Bebas",
+        "Blueprint - The Forge Constellation App",
+        "Titanium",
+        "Orichalcum",
+        "Magnar Iron-Lung",
+        "Calamity Ore",
+        "Borin Anvil-Heart Kael",
+        "Vaelen The Fractured Null",
+        "Aetherium Shard",
+        "Meteoric Iron",
+        "09 - Tokoh Legendaris & Dewa Tempa",
+        "00-START-HERE"
+      ],
+      "summary": "\"Kalian menyebut Hukum Ketahanan Mekanik sebagai batas takdir. Menurut kalkulasi torsi ke-412 milikku, takdir hanyalah roda gigi yang belum cukup keras dilumasi.\""
+    },
+    {
+      "id": "vaelen-the-fractured-null",
+      "title": "Vaelen The Fractured Null",
+      "filePath": "10-World-and-NPCs/Legendary-NPCs/Vaelen The Fractured Null.md",
+      "npc_name": "Vaelen The Fractured Null",
+      "race": "Star-Scarred (The Fractured)",
+      "level": 98,
+      "rank": "Forge-Ascendant",
+      "specialization": [
+        "Void-Handler & Relic-Restorer",
+        "Star-Splicer"
+      ],
+      "guild_or_location": "Astral Citadel (Star-Watch Citadel) — The Astral Wardens",
+      "signature_creation": "[[Aethel-Null, The Quiet End]] & [[Chrono-Pocket Astrolabe]]",
+      "max_thermal_tier": "T5",
+      "forging_quirk": "Tidak pernah menyentuh logam T1 karena residu kehampaannya langsung meretakkan besi biasa; suaranya kerap terdengar sepersekian detik terlambat akibat paparan panjang Chronosteel.",
+      "tags": [
+        "npc",
+        "blacksmith",
+        "legendary-npc",
+        "star-scarred",
+        "astral-wardens",
+        "forge-ascendant"
+      ],
+      "wikilinks": [
+        "08 - Ras, Fisiologi Tempa, & Politik Spesies",
+        "Sistem Leveling & Spesialisasi Langka",
+        "Faksi & Wilayah Dunia",
+        "Aethel-Null, The Quiet End",
+        "Chrono-Pocket Astrolabe",
+        "Null-Ward Grimoire Shield",
+        "Valkor, The First Smith",
+        "Blueprint - The Forge Constellation App",
+        "Wiki Rune & Ukiran",
+        "Primordial Weapons - The Unforged",
+        "Siklus Dunia & World Events",
+        "Lyraen of the Spire",
+        "Unit-00 The Clockwork Heretic",
+        "Nerissa of the Atoll",
+        "Voidsteel",
+        "Chronosteel",
+        "Neutronium",
+        "Aetherium Shard",
+        "Primordial Ore",
+        "09 - Tokoh Legendaris & Dewa Tempa",
+        "01 - Kosmologi & Mitos Penciptaan",
+        "00-START-HERE"
+      ],
+      "summary": "\"Mereka memanggilku pariah karena besi desa hancur di telapak tanganku. Biarlah—ketika langit Khor-Vael retak dan kehampaan mengalir masuk, bukan besi desa yang akan menahan semesta tetap utuh.\""
+    },
+    {
+      "id": "valkor-the-first-smith",
+      "title": "Valkor, The First Smith",
+      "filePath": "10-World-and-NPCs/Legendary-NPCs/Valkor, The First Smith.md",
+      "npc_name": "Valkor, The First Smith",
+      "race": "Entitas Primordial / God of Blacksmiths",
+      "level": 100,
+      "rank": "Primordial Sovereign (Beyond Forge-Ascendant)",
+      "specialization": [
+        "All Five Sectors (Origin of The Forge Constellation)"
+      ],
+      "guild_or_location": "The Akashic Anvil (Di Balik Tirai Bintang Khor-Vael)",
+      "signature_creation": "5 [[Primordial Weapons - The Unforged]] & Khor-Vael (The Tempered Realm)",
+      "max_thermal_tier": "T5+",
+      "forging_quirk": "Jarang berbicara dengan bahasa fana; ia menilai seluruh jiwa, disiplin, dan kebenaran seorang penantang hanya melalui resonansi satu dentuman palu di atas The Akashic Anvil.",
+      "tags": [
+        "npc",
+        "primordial",
+        "deity",
+        "legendary-npc",
+        "akashic-anvil",
+        "endgame"
+      ],
+      "wikilinks": [
+        "01 - Kosmologi & Mitos Penciptaan",
+        "The Forge Constellation (Passive Web)",
+        "Sistem Kompleksitas Metalurgi",
+        "Primordial Weapons - The Unforged",
+        "Hukum Keterbatasan & Kemustahilan",
+        "Vaelen The Fractured Null",
+        "Primordial-Forged Claymore Genesis",
+        "Chrono-Pocket Astrolabe",
+        "Konsep Game Engine",
+        "Magnar Iron-Lung",
+        "Lyraen of the Spire",
+        "Unit-00 The Clockwork Heretic",
+        "Borin Anvil-Heart Kael",
+        "Nerissa of the Atoll",
+        "02 - Linimasa Sejarah (5 Ages of the Forge)",
+        "09 - Tokoh Legendaris & Dewa Tempa",
+        "Sistem Leveling & Spesialisasi Langka",
+        "00-START-HERE"
+      ],
+      "summary": "\"Jangan tunjukkan padaku seberapa tajam pedangmu, anak fana. Tunjukkan padaku apa yang sanggup kau korbankan ketika api menuntut harga yang setara—dan barulah aku akan mendengarkan dentuman palumu.\""
+    }
+  ]
+}

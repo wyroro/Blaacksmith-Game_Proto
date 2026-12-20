@@ -1,0 +1,28 @@
+{
+  "name": "blacksmith-engine-wiki-parser",
+  "version": "1.0.0",
+  "description": "Vault-to-JSON Parser for Blacksmith & Crafting Game Engine (Khor-Vael)",
+  "type": "module",
+  "scripts": {
+    "parse-vault": "tsx scripts/vaultParser.ts",
+    "sync-godot": "tsx scripts/syncGodot.ts",
+    "blender:textures": "python blender-pipeline/generate_painted_textures.py",
+    "blender:build": "python blender-pipeline/generate_painted_textures.py && \"C:\\Program Files\\Blender Foundation\\Blender 4.5\\blender.exe\" --background --python blender-pipeline/build_khorvael_assets.py",
+    "godot:verify": "\"C:\\Users\\ROG\\Downloads\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64_console.exe\" --headless --path khor-vael-godot res://scenes/VerifyHeadless.tscn",
+    "godot:play": "\"C:\\Users\\ROG\\Downloads\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64.exe\" --path khor-vael-godot",
+    "godot:editor": "\"C:\\Users\\ROG\\Downloads\\Godot_v4.8-stable_win64.exe\\Godot_v4.8-stable_win64.exe\" --editor --path khor-vael-godot",
+    "wiki:status": "tsx scripts/wikiTools.ts status",
+    "wiki:search": "tsx scripts/wikiTools.ts search",
+    "wiki:lint": "tsx scripts/wikiTools.ts lint",
+    "wiki:index": "tsx scripts/wikiTools.ts index",
+    "wiki:log": "tsx scripts/wikiTools.ts log"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

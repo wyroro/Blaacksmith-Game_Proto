@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANTIGRAVITY VN STUDIO</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="studio-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-title">ANTIGRAVITY VN STUDIO</div>
+        <div class="brand-sub" id="brand-sub">Creative Director Workbench</div>
+      </div>
+
+      <nav class="nav-list" aria-label="Studio Modules">
+        <button class="nav-btn active" data-view="dashboard">
+          <span>DASHBOARD</span><span class="nav-badge" id="badge-entities">0</span>
+        </button>
+        <button class="nav-btn" data-view="world-bible">
+          <span>WORLD BIBLE</span><span class="nav-badge" id="badge-chars">0</span>
+        </button>
+        <button class="nav-btn" data-view="story-studio">
+          <span>STORY STUDIO</span><span class="nav-badge" id="badge-scenes">0</span>
+        </button>
+        <button class="nav-btn" data-view="vn-designer">
+          <span>VN DESIGNER</span><span class="nav-badge" id="badge-routes">0</span>
+        </button>
+        <button class="nav-btn" data-view="quests-achievements">
+          <span>QUEST &amp; ACHIEVEMENT</span><span class="nav-badge" id="badge-quests">0</span>
+        </button>
+        <button class="nav-btn" data-view="agent-control">
+          <span>AGENT CONTROL</span><span class="nav-badge">9</span>
+        </button>
+        <button class="nav-btn" data-view="approval-center">
+          <span>APPROVAL CENTER</span><span class="nav-badge warn" id="badge-approvals">0</span>
+        </button>
+        <button class="nav-btn" data-view="knowledge-sync">
+          <span>KNOWLEDGE SYNC</span><span class="nav-badge" id="badge-sync">RO</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div>ROLE: CREATIVE DIRECTOR</div>
+        <div id="vault-ro-indicator">VAULT: READ-ONLY</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-title" id="topbar-title">DASHBOARD</div>
+        <div class="topbar-actions">
+          <button class="btn teal" id="btn-top-sync">Sync Vault</button>
+          <button class="btn primary" id="btn-top-validate">Run Continuity Audit</button>
+        </div>
+      </header>
+
+      <main class="content" id="view-root">
+        Loading ANTIGRAVITY VN STUDIO...
+      </main>
+    </div>
+  </div>
+
+  <div id="toast-root" style="display:none" class="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

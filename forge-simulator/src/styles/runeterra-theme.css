@@ -1,0 +1,115 @@
+/* Khor-Vael — Legends of Runeterra Chamfered Gold & Obsidian UI Theme */
+:root {
+  --kv-obsidian-base: #090D14;
+  --kv-obsidian-panel: rgba(13, 19, 29, 0.84);
+  --kv-obsidian-card: rgba(17, 24, 36, 0.88);
+  --kv-gold-bright: #F3D68C;
+  --kv-gold-active: #C8AA6E;
+  --kv-gold-border: rgba(200, 170, 110, 0.42);
+  --kv-brass-dark: #785A28;
+  --kv-molten-amber: #F59E0B;
+  --kv-arcane-teal: #0AC8B9;
+  --kv-danger-crimson: #EF4444;
+  --kv-font-display: 'Cinzel', Georgia, serif;
+  --kv-font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.kv-chamfer-panel {
+  clip-path: polygon(
+    10px 0, calc(100% - 10px) 0,
+    100% 10px, 100% calc(100% - 10px),
+    calc(100% - 10px) 100%, 10px 100%,
+    0 calc(100% - 10px), 0 10px
+  );
+  background: var(--kv-obsidian-panel);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--kv-gold-border);
+  box-shadow: inset 0 0 0 1px rgba(200, 170, 110, 0.14), 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+.kv-chamfer-card {
+  clip-path: polygon(
+    7px 0, calc(100% - 7px) 0,
+    100% 7px, 100% calc(100% - 7px),
+    calc(100% - 7px) 100%, 7px 100%,
+    0 calc(100% - 7px), 0 7px
+  );
+  background: var(--kv-obsidian-card);
+  border: 1px solid rgba(120, 90, 40, 0.72);
+  transition: transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1), border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.kv-chamfer-card:hover:not([data-locked="true"]) {
+  transform: translateY(-3px);
+  border-color: var(--kv-gold-active);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45), 0 0 14px rgba(200, 170, 110, 0.22);
+}
+
+.kv-chamfer-card[data-selected="true"] {
+  border-color: var(--kv-gold-bright);
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.35), inset 0 0 16px rgba(245, 158, 11, 0.15);
+}
+
+.kv-chamfer-btn {
+  clip-path: polygon(
+    8px 0, calc(100% - 8px) 0,
+    100% 8px, 100% calc(100% - 8px),
+    calc(100% - 8px) 100%, 8px 100%,
+    0 calc(100% - 8px), 0 8px
+  );
+}
+
+.kv-font-display { font-family: var(--kv-font-display); }
+.kv-tabular { font-variant-numeric: tabular-nums; }
+
+@keyframes kvBreathing {
+  0%, 100% { transform: scaleY(1) translateY(0px); }
+  50% { transform: scaleY(1.012) translateY(-2px); }
+}
+
+@keyframes kvDialSpinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.kv-actor-breathing {
+  animation: kvBreathing 3.8s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.kv-dial-ring-spin {
+  animation: kvDialSpinSlow 24s linear infinite;
+}
+
+.kv-dial-ring-spin-fast {
+  animation: kvDialSpinSlow 6s linear infinite;
+}
+
+/* Scene-adaptive Hero Foreground Rim Lights */
+.kv-rim-forging, .kv-rim-smelting { filter: drop-shadow(0 0 28px rgba(245, 158, 11, 0.35)); }
+.kv-rim-home { filter: drop-shadow(0 0 26px rgba(251, 146, 60, 0.28)); }
+.kv-rim-mining { filter: drop-shadow(0 0 26px rgba(56, 189, 248, 0.26)); }
+.kv-rim-shop { filter: drop-shadow(0 0 26px rgba(200, 170, 110, 0.28)); }
+
+/* Unified subtle obsidian & gold scrollbar */
+.kv-scroll::-webkit-scrollbar,
+.rt-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.kv-scroll::-webkit-scrollbar-track,
+.rt-scroll::-webkit-scrollbar-track {
+  background: rgba(9, 13, 20, 0.65);
+}
+
+.kv-scroll::-webkit-scrollbar-thumb,
+.rt-scroll::-webkit-scrollbar-thumb {
+  background: rgba(120, 90, 40, 0.72);
+}
+
+.kv-scroll::-webkit-scrollbar-thumb:hover,
+.rt-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--kv-gold-active);
+}

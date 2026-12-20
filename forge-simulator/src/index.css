@@ -1,0 +1,563 @@
+@import "tailwindcss";
+@import "./styles/runeterra-theme.css";
+@import "./styles/poe-theme.css";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --dark-obsidian: #0b090a;
+    --smoked-charcoal: #181516;
+    --antique-bronze: #9c7a4c;
+    --bronze-dark: #3a2a1a;
+    --molten-gold: #f59e0b;
+    --crimson-deep: #7f1d1d;
+    --crimson-bright: #dc2626;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: #0b090a;
+    font-family: var(--font-sans);
+    color: #efe7da;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+}
+
+/* Custom Golden-Bronze Metallic Arrow Cursor for Interactive Workshop */
+.forge-cursor-zone {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fef08a'/%3E%3Cstop offset='45%25' stop-color='%23b58e58'/%3E%3Cstop offset='100%25' stop-color='%234a341e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M3 2 L22 12 L13.5 14.5 L11 23 Z' fill='url(%23g)' stroke='%231a120a' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M6.5 6.5 L15.5 11.5 L11.5 12.8 L10.2 16.8 Z' fill='%237f1d1d' opacity='0.85'/%3E%3C/svg%3E") 3 2, auto;
+}
+
+.forge-cursor-zone button:not(:disabled),
+.forge-cursor-zone select:not(:disabled),
+.forge-cursor-zone input[type='checkbox'],
+.forge-cursor-zone input[type='range'],
+.forge-cursor-zone [role='button'] {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cdefs%3E%3ClinearGradient id='gp' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23fffbeb'/%3E%3Cstop offset='40%25' stop-color='%23f59e0b'/%3E%3Cstop offset='100%25' stop-color='%237c2d12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M3 2 L23 12 L14 14.8 L11.2 24 Z' fill='url(%23gp)' stroke='%231c0f08' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M6.5 6.5 L16 11.5 L12 13 L10.5 17 Z' fill='%23dc2626'/%3E%3C/svg%3E") 3 2, pointer;
+}
+
+/* Gothic Obsidian & Antique Bronze Panels */
+.obsidian-panel {
+  background: linear-gradient(180deg, rgba(24, 21, 22, 0.96) 0%, rgba(11, 9, 10, 0.98) 100%);
+  border: 1px solid rgba(156, 122, 76, 0.34);
+  box-shadow:
+    0 18px 42px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 rgba(236, 200, 140, 0.12),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.65);
+}
+
+.bronze-card {
+  background: linear-gradient(180deg, #1b1718 0%, #100d0e 100%);
+  border: 1px solid rgba(156, 122, 76, 0.38);
+  box-shadow: inset 0 1px 0 rgba(254, 240, 138, 0.08), 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+/* Legacy Glow Utilities aligned to Molten Gold & Crimson */
+.ember-glow {
+  box-shadow: 0 0 28px rgba(220, 38, 38, 0.38), inset 0 1px 0 rgba(254, 215, 170, 0.28);
+}
+
+.arcane-glow {
+  box-shadow: 0 0 26px rgba(168, 85, 247, 0.32), inset 0 1px 0 rgba(233, 213, 255, 0.22);
+}
+
+.kintsugi-glow {
+  box-shadow: 0 0 34px rgba(245, 158, 11, 0.5), inset 0 1px 0 rgba(254, 240, 138, 0.48);
+}
+
+/* Smooth Step Wizard Transition */
+@keyframes step-enter {
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.animate-step-enter {
+  animation: step-enter 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Blazing Golden-Amber Altar Border Flow */
+@keyframes altar-blaze-dash {
+  0% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -440; }
+}
+
+.animate-altar-blaze {
+  stroke-dasharray: 95 45 55 45 120 80;
+  animation: altar-blaze-dash 3.2s linear infinite;
+}
+
+.animate-altar-blaze-reverse {
+  stroke-dasharray: 65 95 80 120 40 40;
+  animation: altar-blaze-dash 4.6s linear infinite reverse;
+}
+
+@keyframes altar-sparkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.5) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.25) rotate(45deg); }
+}
+
+.animate-altar-sparkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: altar-sparkle 1.8s ease-in-out infinite;
+}
+
+/* BDO Geometric Diamond Conduit Animations */
+@keyframes conduit-beam-left {
+  0% { stroke-dashoffset: 160; opacity: 0.3; }
+  50% { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+
+.animate-conduit-left {
+  stroke-dasharray: 160;
+  animation: conduit-beam-left 0.48s ease-out forwards;
+}
+
+@keyframes diamond-core-burst {
+  0% { transform: scale(0.85); opacity: 0.5; }
+  50% { transform: scale(1.28); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.95; }
+}
+
+.animate-diamond-burst {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: diamond-core-burst 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes conduit-plasma-right {
+  0% { stroke-dashoffset: 180; opacity: 0; }
+  25% { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+
+.animate-conduit-right {
+  stroke-dasharray: 180;
+  animation: conduit-plasma-right 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes chevron-pulse {
+  0%, 100% { opacity: 0.45; transform: translateX(0); }
+  50% { opacity: 1; transform: translateX(3px); }
+}
+
+.animate-chevron-glow {
+  animation: chevron-pulse 1.5s ease-in-out infinite;
+}
+
+/* Interactive Hammer Swing Animations (wind-up -> impact -> rebound) */
+@keyframes hammer-swing-heavy {
+  0% { transform: rotate(22deg) translate(0, 0); }
+  22% { transform: rotate(48deg) translate(12px, -16px); }
+  48% { transform: rotate(-44deg) translate(-28px, 28px); }
+  66% { transform: rotate(-18deg) translate(-10px, 8px); }
+  100% { transform: rotate(22deg) translate(0, 0); }
+}
+
+@keyframes hammer-swing-precision {
+  0% { transform: rotate(22deg) translate(0, 0); }
+  24% { transform: rotate(34deg) translate(6px, -8px); }
+  50% { transform: rotate(-38deg) translate(-24px, 24px); }
+  72% { transform: rotate(-10deg) translate(-6px, 4px); }
+  100% { transform: rotate(22deg) translate(0, 0); }
+}
+
+.animate-hammer-heavy {
+  transform-origin: 85% 82%;
+  animation: hammer-swing-heavy 0.34s cubic-bezier(0.22, 0.85, 0.32, 1) forwards;
+}
+
+.animate-hammer-precision {
+  transform-origin: 85% 82%;
+  animation: hammer-swing-precision 0.26s cubic-bezier(0.22, 0.85, 0.32, 1) forwards;
+}
+
+/* Micro Screen Shake on Sloppy Hit / Heavy Impact */
+@keyframes anvil-shake {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  18% { transform: translate3d(-5px, 2px, 0) rotate(-0.5deg); }
+  38% { transform: translate3d(5px, -2px, 0) rotate(0.5deg); }
+  60% { transform: translate3d(-3px, 2px, 0); }
+  80% { transform: translate3d(3px, -1px, 0); }
+}
+
+.animate-anvil-shake {
+  animation: anvil-shake 0.28s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+/* Furnace Bellows Wind Gust */
+@keyframes wind-gust {
+  0% { opacity: 0; transform: translateX(-18px) scaleX(0.6); }
+  35% { opacity: 0.9; transform: translateX(10px) scaleX(1.1); }
+  100% { opacity: 0; transform: translateX(48px) scaleX(1.3); }
+}
+
+.animate-wind-gust {
+  animation: wind-gust 0.36s ease-out forwards;
+}
+
+/* Floating Callout Text */
+@keyframes float-callout {
+  0% { opacity: 0; transform: translate(-50%, 8px) scale(0.88); }
+  20% { opacity: 1; transform: translate(-50%, -6px) scale(1.06); }
+  100% { opacity: 0; transform: translate(-50%, -34px) scale(0.96); }
+}
+
+.animate-float-callout {
+  animation: float-callout 0.92s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Golden Kintsugi Crack Glow Drawing */
+@keyframes kintsugi-trace {
+  0% { stroke-dashoffset: 180; opacity: 0.2; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+
+.animate-kintsugi-crack {
+  stroke-dasharray: 180;
+  animation: kintsugi-trace 1.1s ease-out forwards;
+}
+
+/* Sloppy Red Crack Flash */
+@keyframes crack-flash {
+  0% { opacity: 0.95; }
+  100% { opacity: 0; }
+}
+
+.animate-crack-flash {
+  animation: crack-flash 0.55s ease-out forwards;
+}
+
+/* Flame Flicker */
+@keyframes flame-flicker {
+  0%, 100% { transform: scaleY(1) scaleX(1); opacity: 0.88; }
+  50% { transform: scaleY(1.09) scaleX(0.95); opacity: 1; }
+}
+
+.animate-flame-flicker {
+  transform-origin: center bottom;
+  animation: flame-flicker 1.3s ease-in-out infinite;
+}
+
+/* Layered Isometric Forge Station VFX Animations */
+@keyframes furnace-pulse {
+  0%, 100% { opacity: 0.72; transform: translate(-50%, -50%) scale(0.96); }
+  50% { opacity: 1; transform: translate(-50%, -50%) scale(1.07); }
+}
+
+.animate-furnace-pulse {
+  animation: furnace-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes bellows-squeeze {
+  0% { transform: translate(-50%, -50%) scale(1, 1); opacity: 0.25; }
+  35% { transform: translate(-50%, -50%) scale(0.88, 0.78) rotate(-3deg); opacity: 0.95; }
+  70% { transform: translate(-50%, -50%) scale(1.04, 1.03) rotate(1deg); opacity: 0.55; }
+  100% { transform: translate(-50%, -50%) scale(1, 1); opacity: 0.25; }
+}
+
+.animate-bellows-squeeze {
+  animation: bellows-squeeze 0.28s cubic-bezier(0.22, 0.85, 0.32, 1) forwards;
+}
+
+@keyframes impact-flash-bloom {
+  0% { opacity: 1; transform: translate(-50%, -50%) scale(0.35); }
+  28% { opacity: 0.98; transform: translate(-50%, -50%) scale(1.25); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.75); }
+}
+
+.animate-impact-flash {
+  animation: impact-flash-bloom 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes quench-aura-bloom {
+  0% { opacity: 0.45; transform: translate(-50%, -50%) scale(0.85); }
+  50% { opacity: 0.95; transform: translate(-50%, -50%) scale(1.12); }
+  100% { opacity: 0.68; transform: translate(-50%, -50%) scale(1); }
+}
+
+.animate-quench-bloom {
+  animation: quench-aura-bloom 1.1s ease-out forwards;
+}
+
+/* Rarity Frame Glows */
+.rarity-frame-Normal {
+  border-color: rgba(156, 122, 76, 0.45);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+}
+.rarity-frame-Uncommon {
+  border-color: rgba(16, 185, 129, 0.55);
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.18), 0 12px 32px rgba(0, 0, 0, 0.65);
+}
+.rarity-frame-Rare {
+  border-color: rgba(6, 182, 212, 0.62);
+  box-shadow: 0 0 28px rgba(6, 182, 212, 0.24), 0 12px 32px rgba(0, 0, 0, 0.65);
+}
+.rarity-frame-Epic {
+  border-color: rgba(168, 85, 247, 0.68);
+  box-shadow: 0 0 32px rgba(168, 85, 247, 0.28), 0 12px 34px rgba(0, 0, 0, 0.68);
+}
+.rarity-frame-Legendary {
+  border-color: rgba(245, 158, 11, 0.82);
+  box-shadow: 0 0 38px rgba(245, 158, 11, 0.36), inset 0 1px 0 rgba(254, 240, 138, 0.35);
+}
+.rarity-frame-Mythos {
+  border-color: rgba(220, 38, 38, 0.85);
+  box-shadow: 0 0 42px rgba(220, 38, 38, 0.38), inset 0 0 20px rgba(245, 158, 11, 0.14);
+}
+.rarity-frame-Godly {
+  border-color: rgba(34, 211, 238, 0.85);
+  box-shadow: 0 0 46px rgba(6, 182, 212, 0.42), 0 0 22px rgba(245, 158, 11, 0.28);
+}
+.rarity-frame-Cosmic {
+  border-color: rgba(217, 70, 239, 0.9);
+  box-shadow: 0 0 54px rgba(168, 85, 247, 0.46), 0 0 28px rgba(245, 158, 11, 0.32);
+}
+.rarity-frame-Kintsugi {
+  border-color: rgba(250, 204, 21, 0.94);
+  box-shadow: 0 0 46px rgba(250, 204, 21, 0.45), inset 0 0 24px rgba(250, 204, 21, 0.16);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b090a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a2a1a;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C8AA6E;
+}
+
+/* ============================================================================
+   LEGENDS OF RUNETERRA (LoR) CHAMFERED PANEL & DIAL UTILITIES
+   Palette: Deep Slate (#090D14), Brushed Gold (#C8AA6E), Dark Brass (#785A28),
+            Molten Amber (#F59E0B), Hextech Teal (#0AC8B9)
+   ============================================================================ */
+.lor-chamfer {
+  clip-path: polygon(
+    12px 0%,
+    calc(100% - 12px) 0%,
+    100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    12px 100%,
+    0% calc(100% - 12px),
+    0% 12px
+  );
+}
+
+.lor-chamfer-sm {
+  clip-path: polygon(
+    7px 0%,
+    calc(100% - 7px) 0%,
+    100% 7px,
+    100% calc(100% - 7px),
+    calc(100% - 7px) 100%,
+    7px 100%,
+    0% calc(100% - 7px),
+    0% 7px
+  );
+}
+
+@keyframes lorDialRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.lor-dial-spin {
+  animation: lorDialRotate 28s linear infinite;
+}
+
+/* ============================================================================
+   BLACKSMITH ACTOR IDLE BREATHING & WORK SWING ANIMATIONS
+   ============================================================================ */
+@keyframes actorBreathe {
+  0%, 100% {
+    transform: scaleY(1) translateY(0px);
+  }
+  50% {
+    transform: scaleY(1.018) translateY(-2px);
+  }
+}
+
+@keyframes actorWorkSwing {
+  0% {
+    transform: rotate(0deg) scaleY(1);
+  }
+  28% {
+    transform: rotate(-5deg) translateY(-4px) scaleY(1.02);
+  }
+  60% {
+    transform: rotate(4deg) translateY(2px) scaleY(0.985);
+  }
+  100% {
+    transform: rotate(0deg) scaleY(1);
+  }
+}
+
+.animate-actor-breathe {
+  animation: actorBreathe 3.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-actor-work {
+  animation: actorWorkSwing 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform-origin: bottom center;
+}
+
+@keyframes candleFlicker {
+  0%, 100% { opacity: 0.55; transform: translate(-50%, -50%) scale(1); }
+  25% { opacity: 0.72; transform: translate(-50%, -50%) scale(1.06); }
+  55% { opacity: 0.48; transform: translate(-50%, -50%) scale(0.96); }
+  80% { opacity: 0.68; transform: translate(-50%, -50%) scale(1.03); }
+}
+
+.animate-candle-flicker {
+  animation: candleFlicker 2.8s ease-in-out infinite;
+}
+
+/* Overhaul V2 Gelombang 2: Ingot Forge Squish + Molten Pour + Cinematic Weapon Reveal */
+@keyframes ingot-forge-impact {
+  0% { transform: scale(1, 1); filter: brightness(1); }
+  22% { transform: scale(1.12, 0.84); filter: brightness(1.85); }
+  55% { transform: scale(0.97, 1.04); filter: brightness(1.25); }
+  100% { transform: scale(1, 1); filter: brightness(1); }
+}
+
+.animate-ingot-impact {
+  transform-origin: center bottom;
+  animation: ingot-forge-impact 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes molten-stream-flow {
+  0% { stroke-dashoffset: 36; }
+  100% { stroke-dashoffset: 0; }
+}
+
+.animate-molten-flow {
+  stroke-dasharray: 12 6;
+  animation: molten-stream-flow 0.45s linear infinite;
+}
+
+@keyframes crucible-bubble {
+  0% { transform: translateY(0) scale(0.7); opacity: 0.9; }
+  65% { opacity: 1; }
+  100% { transform: translateY(-16px) scale(1.25); opacity: 0; }
+}
+
+.animate-crucible-bubble {
+  animation: crucible-bubble 1.1s ease-out infinite;
+}
+
+@keyframes weapon-reveal-float {
+  0%, 100% { transform: translateY(0px) rotate(-14deg); }
+  50% { transform: translateY(-9px) rotate(-12.5deg); }
+}
+
+.animate-weapon-float {
+  animation: weapon-reveal-float 4.2s ease-in-out infinite;
+}
+
+@keyframes weapon-reveal-enter {
+  0% { opacity: 0; transform: scale(0.76) translateY(22px); filter: brightness(2.2) blur(4px); }
+  55% { opacity: 1; filter: brightness(1.35) blur(0px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); filter: brightness(1) blur(0px); }
+}
+
+.animate-weapon-reveal {
+  animation: weapon-reveal-enter 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes weapon-light-sweep {
+  0% { transform: translateX(-140%) skewX(-24deg); opacity: 0; }
+  25% { opacity: 0.75; }
+  60% { opacity: 0.65; }
+  100% { transform: translateX(220%) skewX(-24deg); opacity: 0; }
+}
+
+.animate-light-sweep {
+  animation: weapon-light-sweep 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes reveal-star-pop {
+  0% { opacity: 0; transform: scale(0.2) rotate(-45deg); }
+  70% { opacity: 1; transform: scale(1.25) rotate(6deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+.animate-star-pop {
+  animation: reveal-star-pop 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ===== 4-STAGE ANIMATED FORGING SEQUENCE ===== */
+@keyframes ember-rise {
+  0% { transform: translateY(18px) scale(0.5); opacity: 0; }
+  25% { opacity: 0.95; }
+  100% { transform: translateY(-76px) translateX(8px) scale(1.1); opacity: 0; }
+}
+.animate-ember-rise {
+  animation: ember-rise 1.6s ease-out infinite;
+}
+
+@keyframes hammer-strike-swing {
+  0% { transform: rotate(-48deg) translate(-10px, -18px); }
+  38% { transform: rotate(18deg) translate(2px, 6px) scale(1.08); }
+  62% { transform: rotate(-10deg) translate(-3px, -4px); }
+  100% { transform: rotate(-28deg) translate(-6px, -10px); }
+}
+.animate-hammer-swing {
+  transform-origin: 80% 80%;
+  animation: hammer-strike-swing 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes spark-spray {
+  0% { transform: translate(0, 0) scale(1); opacity: 1; }
+  100% { transform: translate(var(--sx, 36px), var(--sy, -28px)) scale(0.2); opacity: 0; }
+}
+.animate-spark-spray {
+  animation: spark-spray 0.42s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes quench-plunge {
+  0% { transform: translateY(-28px) scale(0.95); filter: brightness(1.85) saturate(1.5); }
+  45% { transform: translateY(12px) scale(1.04); filter: brightness(1.3) saturate(1.1); }
+  100% { transform: translateY(0px) scale(1); filter: brightness(1) saturate(1); }
+}
+.animate-quench-plunge {
+  animation: quench-plunge 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes steam-plume {
+  0% { transform: translateY(14px) scale(0.6); opacity: 0; }
+  30% { opacity: 0.72; }
+  100% { transform: translateY(-64px) scale(1.55); opacity: 0; }
+}
+.animate-steam-plume {
+  animation: steam-plume 1.9s ease-out infinite;
+}

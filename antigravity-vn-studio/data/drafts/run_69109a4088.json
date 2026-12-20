@@ -1,0 +1,510 @@
+{
+  "run_id": "run_69109a4088",
+  "created_at": "2026-12-16T10:25:43+00:00",
+  "creative_brief": "Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption.",
+  "classification": "PROPOSED",
+  "requires_creative_director_approval": true,
+  "tasks": [
+    {
+      "task_id": "task_49242052f5",
+      "assigned_to": "LORE_ANALYST",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Extract canonical context for brief",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_14e9cc7112",
+      "assigned_to": "STORY_ARCHITECT",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Draft story arc & chapter outline",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_6655f1f759",
+      "assigned_to": "CHARACTER_DESIGNER",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Assemble character & voice dossier",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_05ce30457f",
+      "assigned_to": "NARRATIVE_WRITER",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Draft opening chapter scene",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_d7baac9071",
+      "assigned_to": "VISUAL_NOVEL_DESIGNER",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Design interactive VN scene & choices",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_e1efcc20d2",
+      "assigned_to": "QUEST_DESIGNER",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Design opening narrative quest",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_1f891e2d22",
+      "assigned_to": "ACHIEVEMENT_DESIGNER",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Design story & hidden achievements",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_35959c8eb1",
+      "assigned_to": "CONTINUITY_EDITOR",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Audit draft bundle for continuity & canon compliance",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    },
+    {
+      "task_id": "task_182e332c96",
+      "assigned_to": "GAME_DIRECTOR",
+      "delegated_by": "GAME_DIRECTOR",
+      "title": "Compile Creative Director Review Package",
+      "created_at": "2026-12-16T10:25:43+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "task_id": "task_49242052f5",
+      "agent": "LORE_ANALYST",
+      "classification": "ESTABLISHED_CONTEXT",
+      "source_references": [],
+      "quality_checks": [
+        "All entities linked to verified Vault source paths."
+      ],
+      "warnings": [],
+      "payload": {
+        "source_references": [],
+        "extracted_entities": [],
+        "unknown_gaps": [
+          "Exact dialogue pacing and scene-level music cues are UNKNOWN in Vault sources."
+        ],
+        "inconsistencies": []
+      }
+    },
+    {
+      "task_id": "task_14e9cc7112",
+      "agent": "STORY_ARCHITECT",
+      "classification": "PROPOSED",
+      "source_references": [],
+      "quality_checks": [
+        "Classified strictly as PROPOSED pending Creative Director sign-off."
+      ],
+      "warnings": [],
+      "payload": {
+        "story_arcs": [
+          {
+            "arc_id": "arc_khor-vael-character-bond-side-st",
+            "title": "Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption.",
+            "arc_kind": "main",
+            "classification": "PROPOSED"
+          }
+        ],
+        "chapter_outlines": [
+          {
+            "chapter_id": "ch_khor-vael-character-bond-side-st_01",
+            "arc_id": "arc_khor-vael-character-bond-side-st",
+            "chapter_code": "CH-01",
+            "title": "Opening Beat — Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption."
+          }
+        ],
+        "mysteries": [
+          "Core mystery seeded by brief: Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption."
+        ],
+        "endings": [
+          "end_khor-vael-character-bond-side-st_true",
+          "end_khor-vael-character-bond-side-st_branch"
+        ],
+        "foreshadowing": [
+          "Early relic/lore callback referencing indexed Vault canon."
+        ]
+      }
+    },
+    {
+      "task_id": "task_6655f1f759",
+      "agent": "CHARACTER_DESIGNER",
+      "classification": "DRAFT",
+      "source_references": [
+        "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md",
+        "10-World-and-NPCs/Legendary-NPCs/Borin Anvil-Heart Kael.md",
+        "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md",
+        "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md",
+        "10-World-and-NPCs/Legendary-NPCs/Lyraen of the Spire.md",
+        "10-World-and-NPCs/Legendary-NPCs/Magnar Iron-Lung.md",
+        "10-World-and-NPCs/Legendary-NPCs/Nerissa of the Atoll.md",
+        "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md",
+        "10-World-and-NPCs/Legendary-NPCs/Unit-00 The Clockwork Heretic.md",
+        "10-World-and-NPCs/Legendary-NPCs/Vaelen The Fractured Null.md",
+        "10-World-and-NPCs/Legendary-NPCs/Valkor, The First Smith.md"
+      ],
+      "quality_checks": [
+        "No canonical character attributes altered silently."
+      ],
+      "warnings": [],
+      "payload": {
+        "character_profiles": [
+          {
+            "character_id": "char_syndicate_archon_morr",
+            "name": "Archon Morr of the Ashen Syndicate",
+            "role": "Shadow Syndicate Mastermind Behind the Condensed Soul-Shard Terror (Act III Antagonist)",
+            "race_or_origin": "Human (Underworld Relic Syndicate)",
+            "source_path": "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md"
+          },
+          {
+            "character_id": "char_borin-anvil-heart-kael",
+            "name": "Borin Anvil-Heart Kael",
+            "role": "Act I–V Mentor & Moral Compass (Grandmaster Lvl 68, Ironbound Guild)",
+            "race_or_origin": "Human (The Tempered)",
+            "source_path": "10-World-and-NPCs/Legendary-NPCs/Borin Anvil-Heart Kael.md"
+          },
+          {
+            "character_id": "char_captain_maren_ferrum",
+            "name": "Captain Maren of Ironhearth",
+            "role": "Ironhearth Border Militia Commander (Act I Commissioning Officer)",
+            "race_or_origin": "Human (Ferrum Republic Militia)",
+            "source_path": null
+          },
+          {
+            "character_id": "char_inspector_vorn_valkaros",
+            "name": "Inspector Vorn of Val-Anvil",
+            "role": "Val-Karos Flesh Edict Field Commander (Act II Warrant Officer)",
+            "race_or_origin": "Ferrok-Kin (Sovereign Courts Inspectorate)",
+            "source_path": "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md"
+          },
+          {
+            "character_id": "char_kaelen-lantern-vex",
+            "name": "Kaelen \"Lantern\" Vex",
+            "role": "Shadow Caravan Master & Catalyst of Temptation (Act I–IV)",
+            "race_or_origin": "Human (Borderland Caravan Syndicate)",
+            "source_path": "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md"
+          },
+          {
+            "character_id": "char_lyraen-of-the-spire",
+            "name": "Lyraen of the Spire",
+            "role": "Runesmith & Ego-Whisperer (Mythic-Smith Lvl 89, Aethel-Spire Conclave)",
+            "race_or_origin": "Aethel-Born (The Ley-Veined)",
+            "source_path": "10-World-and-NPCs/Legendary-NPCs/Lyraen of the Spire.md"
+          },
+          {
+            "character_id": "char_magnar-iron-lung",
+            "name": "Magnar Iron-Lung",
+            "role": "Royal Mythic-Smith & Flesh Edict Enforcer (Lvl 86, Val-Karos Sovereign Courts)",
+            "race_or_origin": "Ferrok-Kin (The Iron-Lunged)",
+            "source_path": "10-World-and-NPCs/Legendary-NPCs/Magnar Iron-Lung.md"
+          },
+          {
+            "character_id": "char_nerissa-of-the-atoll",
+            "name": "Nerissa of the Atoll",
+            "role": "Maritime Navigator & Hydrostatic Mythic-Smith (Lvl 82, Leviathan Bone Atoll)",
+            "race_or_origin": "Pelagian (The Tide-Forged)",
+            "source_path": "10-World-and-NPCs/Legendary-NPCs/Nerissa of the Atoll.md"
+          },
+          {
+            "character_id": "char_apprentice_protagonist",
+            "name": "The Apprentice (Heir of the Cracked Anvil)",
+            "role": "Player Protagonist — Level 1 Borderland Blacksmith",
+            "race_or_origin": "Selectable (Human / Ferrok-Kin / Aethel-Born / Kineti-Construct / Pelagian / Star-Scarred)",
+            "source_path": "12-World-Bible/10 - Story Mode & Kampanye Naratif Khor-Vael.md"
+          },
+          {
+            "character_id": "char_unit-00-the-clockwork-heretic",
+            "name": "Unit-00 The Clockwork Heretic",
+            "role": "Kinetic Artificer & Calamity-Tamer (Grandmaster Lvl 70, Crater Scavengers)",
+            "race_or_origin": "Kineti-Construct (The Self-Forged)",
+            "source_path": "10-World-and-NPCs/Legendary-NPCs/Unit-00 The Clockwork Heretic.md"
+          },
+          {
+            "character_id": "char_vaelen-the-fractured-null",
+            "name": "Vaelen The Fractured Null",
+            "role": "Forge-Ascendant & Keeper of the World Singularity Registry (Lvl 98, Astral Citadel)",
+            "race_or_origin": "Star-Scarred (The Fractured)",
+            "source_path": "10-World-and-NPCs/Legendary-NPCs/Vaelen The Fractured Null.md"
+          },
+          {
+            "character_id": "char_valkor-the-first-smith",
+            "name": "Valkor, The First Smith",
+            "role": "Primordial Sovereign & Judge of The Akashic Anvil (Beyond Lvl 100)",
+            "race_or_origin": "Primordial Entity (God of Blacksmiths)",
+            "source_path": "10-World-and-NPCs/Legendary-NPCs/Valkor, The First Smith.md"
+          }
+        ],
+        "relationship_edges": [],
+        "voice_guides": {
+          "char_syndicate_archon_morr": "Preserve canonical role (Shadow Syndicate Mastermind Behind the Condensed Soul-Shard Terror (Act III Antagonist)) & origin (Human (Underworld Relic Syndicate))",
+          "char_borin-anvil-heart-kael": "Preserve canonical role (Act I–V Mentor & Moral Compass (Grandmaster Lvl 68, Ironbound Guild)) & origin (Human (The Tempered))",
+          "char_captain_maren_ferrum": "Preserve canonical role (Ironhearth Border Militia Commander (Act I Commissioning Officer)) & origin (Human (Ferrum Republic Militia))",
+          "char_inspector_vorn_valkaros": "Preserve canonical role (Val-Karos Flesh Edict Field Commander (Act II Warrant Officer)) & origin (Ferrok-Kin (Sovereign Courts Inspectorate))",
+          "char_kaelen-lantern-vex": "Preserve canonical role (Shadow Caravan Master & Catalyst of Temptation (Act I–IV)) & origin (Human (Borderland Caravan Syndicate))",
+          "char_lyraen-of-the-spire": "Preserve canonical role (Runesmith & Ego-Whisperer (Mythic-Smith Lvl 89, Aethel-Spire Conclave)) & origin (Aethel-Born (The Ley-Veined))",
+          "char_magnar-iron-lung": "Preserve canonical role (Royal Mythic-Smith & Flesh Edict Enforcer (Lvl 86, Val-Karos Sovereign Courts)) & origin (Ferrok-Kin (The Iron-Lunged))",
+          "char_nerissa-of-the-atoll": "Preserve canonical role (Maritime Navigator & Hydrostatic Mythic-Smith (Lvl 82, Leviathan Bone Atoll)) & origin (Pelagian (The Tide-Forged))",
+          "char_apprentice_protagonist": "Preserve canonical role (Player Protagonist — Level 1 Borderland Blacksmith) & origin (Selectable (Human / Ferrok-Kin / Aethel-Born / Kineti-Construct / Pelagian / Star-Scarred))",
+          "char_unit-00-the-clockwork-heretic": "Preserve canonical role (Kinetic Artificer & Calamity-Tamer (Grandmaster Lvl 70, Crater Scavengers)) & origin (Kineti-Construct (The Self-Forged))",
+          "char_vaelen-the-fractured-null": "Preserve canonical role (Forge-Ascendant & Keeper of the World Singularity Registry (Lvl 98, Astral Citadel)) & origin (Star-Scarred (The Fractured))",
+          "char_valkor-the-first-smith": "Preserve canonical role (Primordial Sovereign & Judge of The Akashic Anvil (Beyond Lvl 100)) & origin (Primordial Entity (God of Blacksmiths))"
+        },
+        "development_arcs": [
+          {
+            "character_id": "char_syndicate_archon_morr",
+            "status": "DRAFT"
+          },
+          {
+            "character_id": "char_borin-anvil-heart-kael",
+            "status": "DRAFT"
+          },
+          {
+            "character_id": "char_captain_maren_ferrum",
+            "status": "DRAFT"
+          },
+          {
+            "character_id": "char_inspector_vorn_valkaros",
+            "status": "DRAFT"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "task_05ce30457f",
+      "agent": "NARRATIVE_WRITER",
+      "classification": "DRAFT",
+      "source_references": [],
+      "quality_checks": [
+        "Follows Story Architect outline strictly."
+      ],
+      "warnings": [],
+      "payload": {
+        "chapter_id": "ch_khor-vael-character-bond-side-st_01",
+        "scenes": [
+          {
+            "scene_id": "scn_khor-vael-character-bond-side-st_01",
+            "chapter_id": "ch_khor-vael-character-bond-side-st_01",
+            "title": "Opening Scene — Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption."
+          }
+        ],
+        "dialogues": [
+          {
+            "dialogue_id": "dlg_khor-vael-character-bond-side-st_01",
+            "scene_id": "scn_khor-vael-character-bond-side-st_01",
+            "speaker_type": "narrator",
+            "text": "[DRAFT] Opening atmospheric narration establishing: Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption."
+          },
+          {
+            "dialogue_id": "dlg_khor-vael-character-bond-side-st_02",
+            "scene_id": "scn_khor-vael-character-bond-side-st_01",
+            "speaker_type": "character",
+            "character_id": "char_syndicate_archon_morr",
+            "text": "[DRAFT] Opening spoken beat aligned with canonical voice rules."
+          }
+        ],
+        "narrative_notes": [
+          "Ready for Visual Novel interactivity pass."
+        ]
+      }
+    },
+    {
+      "task_id": "task_d7baac9071",
+      "agent": "VISUAL_NOVEL_DESIGNER",
+      "classification": "DRAFT",
+      "source_references": [],
+      "quality_checks": [
+        "Distinct persistent flags on every choice (no false choices)."
+      ],
+      "warnings": [],
+      "payload": {
+        "interactive_scenes": [
+          {
+            "scene_id": "scn_khor-vael-character-bond-side-st_01",
+            "background_ref": "loc_03-atlas-geografi-ekosistem-bioma",
+            "transition_type": "fade"
+          }
+        ],
+        "choices": [
+          {
+            "choice_id": "chc_khor-vael-character-bond-side-st_a",
+            "scene_id": "scn_khor-vael-character-bond-side-st_01",
+            "prompt_text": "Investigate canonical evidence carefully",
+            "flags_delta": {
+              "flag_khor-vael-character-bond-side-st_investigated": true
+            }
+          },
+          {
+            "choice_id": "chc_khor-vael-character-bond-side-st_b",
+            "scene_id": "scn_khor-vael-character-bond-side-st_01",
+            "prompt_text": "Take a bold risk to force an immediate confrontation",
+            "flags_delta": {
+              "flag_khor-vael-character-bond-side-st_bold": true
+            }
+          }
+        ],
+        "story_flags": [
+          {
+            "flag_key": "flag_khor-vael-character-bond-side-st_investigated",
+            "flag_type": "boolean"
+          },
+          {
+            "flag_key": "flag_khor-vael-character-bond-side-st_bold",
+            "flag_type": "boolean"
+          }
+        ],
+        "routes": [
+          {
+            "route_id": "route_khor-vael-character-bond-side-st_main",
+            "name": "Main Route — Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption."
+          }
+        ],
+        "ending_conditions": [
+          {
+            "ending_id": "end_khor-vael-character-bond-side-st_true",
+            "requires": [
+              "flag_khor-vael-character-bond-side-st_investigated"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "task_e1efcc20d2",
+      "agent": "QUEST_DESIGNER",
+      "classification": "DRAFT",
+      "source_references": [],
+      "quality_checks": [
+        "Quest anchored directly to chapter and canonical actors."
+      ],
+      "warnings": [],
+      "payload": {
+        "quests": [
+          {
+            "quest_id": "qst_khor-vael-character-bond-side-st_01",
+            "title": "Opening Inquiry: Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption.",
+            "quest_type": "main",
+            "chapter_id": "ch_khor-vael-character-bond-side-st_01",
+            "related_characters": [
+              "char_syndicate_archon_morr",
+              "char_borin-anvil-heart-kael"
+            ],
+            "related_locations": [
+              "loc_03-atlas-geografi-ekosistem-bioma"
+            ]
+          }
+        ],
+        "quest_dependencies": [],
+        "narrative_hooks": [
+          "Triggered at scene scn_khor-vael-character-bond-side-st_01"
+        ]
+      }
+    },
+    {
+      "task_id": "task_1f891e2d22",
+      "agent": "ACHIEVEMENT_DESIGNER",
+      "classification": "DRAFT",
+      "source_references": [],
+      "quality_checks": [
+        "Achievement bound to verifiable quest completion condition."
+      ],
+      "warnings": [],
+      "payload": {
+        "achievements": [
+          {
+            "achievement_id": "ach_khor-vael-character-bond-side-st_first_step",
+            "name": "First Spark of Inquiry",
+            "achievement_type": "story",
+            "related_quest_id": "qst_khor-vael-character-bond-side-st_01",
+            "unlock_conditions": [
+              "quest_completed:qst_khor-vael-character-bond-side-st_01"
+            ],
+            "is_hidden": false
+          }
+        ],
+        "achievement_chains": []
+      }
+    },
+    {
+      "task_id": "task_35959c8eb1",
+      "agent": "CONTINUITY_EDITOR",
+      "classification": "DRAFT",
+      "source_references": [],
+      "quality_checks": [
+        "Zero silent canon conflict resolution."
+      ],
+      "warnings": [
+        "No matching canonical Vault notes found for focus keyword; verify lore alignment."
+      ],
+      "payload": {
+        "validation_summary": "Pre-proposal structural check complete.",
+        "errors": [],
+        "warnings": [
+          "No matching canonical Vault notes found for focus keyword; verify lore alignment."
+        ],
+        "infos": [
+          "Checked 12 canonical characters, 3 locations, 1 factions."
+        ],
+        "escalate_to_director": true
+      }
+    },
+    {
+      "task_id": "task_182e332c96",
+      "agent": "GAME_DIRECTOR",
+      "classification": "PROPOSED",
+      "source_references": [],
+      "quality_checks": [
+        "Game Director did NOT approve canon; escalated to Creative Director."
+      ],
+      "warnings": [],
+      "payload": {
+        "brief_id": "run_69109a4088",
+        "delegation_plan": [
+          {
+            "task_id": "task_49242052f5",
+            "agent": "LORE_ANALYST",
+            "title": "Extract canonical context for brief"
+          },
+          {
+            "task_id": "task_14e9cc7112",
+            "agent": "STORY_ARCHITECT",
+            "title": "Draft story arc & chapter outline"
+          },
+          {
+            "task_id": "task_6655f1f759",
+            "agent": "CHARACTER_DESIGNER",
+            "title": "Assemble character & voice dossier"
+          },
+          {
+            "task_id": "task_05ce30457f",
+            "agent": "NARRATIVE_WRITER",
+            "title": "Draft opening chapter scene"
+          },
+          {
+            "task_id": "task_d7baac9071",
+            "agent": "VISUAL_NOVEL_DESIGNER",
+            "title": "Design interactive VN scene & choices"
+          },
+          {
+            "task_id": "task_e1efcc20d2",
+            "agent": "QUEST_DESIGNER",
+            "title": "Design opening narrative quest"
+          },
+          {
+            "task_id": "task_1f891e2d22",
+            "agent": "ACHIEVEMENT_DESIGNER",
+            "title": "Design story & hidden achievements"
+          },
+          {
+            "task_id": "task_35959c8eb1",
+            "agent": "CONTINUITY_EDITOR",
+            "title": "Audit draft bundle for continuity & canon compliance"
+          }
+        ],
+        "review_summary": "All 8 specialist agents completed draft outputs for 'Khor-Vael Character Bond Side Stories Pack: Borin's Vanished Partner Ledger, Unit-00's Pre-Mechanical Memory Cell, Nerissa's Uncharted Shroud Expedition, Lyraen's Resonance Violin Shatterstring, and Kaelen 'Lantern' Vex's Final Brass Coin Redemption.'. Awaiting explicit Creative Director approval before any canon promotion.",
+        "escalation_items": [
+          "No matching canonical Vault notes found for focus keyword; verify lore alignment."
+        ]
+      }
+    }
+  ]
+}

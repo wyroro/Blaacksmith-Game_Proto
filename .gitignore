@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.zip
+forge-simulator/.khor-vael-app-profile/
+antigravity-vn-studio/.venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.obsidian/
+.copilot/
+khor-vael-godot/.godot/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

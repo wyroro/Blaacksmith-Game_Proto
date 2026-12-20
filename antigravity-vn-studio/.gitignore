@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/studio.db
+data/studio.db-wal
+data/studio.db-shm
+data/backups/
+data/exports/

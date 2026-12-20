@@ -1,0 +1,97 @@
+{
+  "project": "Khor-Vael: Metallurgy & Anomaly Forging Simulator",
+  "uiStyle": "Legends of Runeterra \u2014 Chamfered Gold & Obsidian Hero Foreground HUD",
+  "version": "1.0.0-all-set-backup",
+  "tokens": {
+    "obsidianBase": "#090D14",
+    "panelSurface": "rgba(13, 19, 29, 0.84)",
+    "goldActive": "#C8AA6E",
+    "goldBright": "#F3D68C",
+    "brassDark": "#785A28",
+    "moltenAmber": "#F59E0B",
+    "arcaneTeal": "#0AC8B9",
+    "dangerCrimson": "#EF4444",
+    "fonts": {
+      "display": "Cinzel",
+      "ui": "Inter (tabular-nums)"
+    }
+  },
+  "assets": {
+    "scenes": {
+      "home": "01_scenes/scene-home-hearth.jpg",
+      "forging": "01_scenes/scene-forging-outdoor.jpg",
+      "smelting": "01_scenes/scene-forging-outdoor.jpg",
+      "mining": "01_scenes/scene-mining-cave.jpg",
+      "shop": "01_scenes/scene-weapon-shop.jpg"
+    },
+    "characters": {
+      "home": "02_characters/char-home.png",
+      "mining": "02_characters/char-mining.png",
+      "forging": "02_characters/char-forge.png",
+      "smelting": "02_characters/char-forge.png",
+      "shop": "02_characters/char-shop.png"
+    },
+    "svgPrimitives": [
+      "badges/gem-t1-emerald.svg",
+      "badges/gem-t2-sapphire.svg",
+      "badges/gem-t3-amethyst.svg",
+      "badges/gem-t4-crimson.svg",
+      "badges/gem-t5-cosmic.svg",
+      "badges/pill-amber.svg",
+      "badges/pill-danger.svg",
+      "badges/pill-gold.svg",
+      "badges/pill-teal.svg",
+      "cards/card-frame-default.svg",
+      "cards/card-frame-locked.svg",
+      "cards/card-frame-selected.svg",
+      "controls/btn-artdeco-gold.svg",
+      "controls/btn-artdeco-obsidian.svg",
+      "controls/dial-button-amber.svg",
+      "controls/dial-button-teal.svg",
+      "controls/timing-gauge-bar.svg",
+      "panels/divider-gold-diamond.svg",
+      "panels/header-ribbon-top.svg",
+      "panels/panel-chamfered-inspector.svg",
+      "panels/panel-chamfered-main.svg",
+      "progress/progress-fill-gold.svg",
+      "progress/progress-fill-molten.svg",
+      "progress/progress-track.svg"
+    ],
+    "skills": [
+      "action_01_pump_bellows.png",
+      "action_02_heavy_strike.png",
+      "action_03_precision_tap.png",
+      "action_04_fold_flux.png",
+      "keystone_01_kintsugi_doctrine.png",
+      "keystone_02_clockwork_heresy.png",
+      "keystone_03_absolute_purity.png",
+      "keystone_04_calamity_vessel.png"
+    ],
+    "constellation": [
+      "constellation_01_r1c1.png",
+      "constellation_02_r1c2.png",
+      "constellation_03_r1c3.png",
+      "constellation_04_r1c4.png",
+      "constellation_05_r1c5.png",
+      "constellation_06_r1c6.png",
+      "constellation_07_r2c1.png",
+      "constellation_08_r2c2.png",
+      "constellation_09_r2c3.png",
+      "constellation_10_r2c4.png",
+      "constellation_11_r2c5.png",
+      "constellation_12_r2c6.png",
+      "constellation_13_r3c1.png",
+      "constellation_14_r3c2.png",
+      "constellation_15_r3c3.png",
+      "constellation_16_r3c4.png",
+      "constellation_17_r3c5.png",
+      "constellation_18_r3c6.png",
+      "constellation_19_r4c1.png",
+      "constellation_20_r4c2.png",
+      "constellation_21_r4c3.png",
+      "constellation_22_r4c4.png",
+      "constellation_23_r4c5.png",
+      "constellation_24_r4c6.png"
+    ]
+  }
+}

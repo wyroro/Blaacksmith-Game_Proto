@@ -1,0 +1,48 @@
+{
+  "project_name": "ANTIGRAVITY VN STUDIO",
+  "version": "0.1.0",
+  "vault": {
+    "path": "d:/Blacksmith-Engine-Wiki",
+    "read_only": true,
+    "excluded_dirs": [
+      ".git",
+      ".obsidian",
+      ".agents",
+      ".copilot",
+      "node_modules",
+      "dist",
+      "antigravity-vn-studio",
+      "forge-simulator",
+      "khor-vael-godot",
+      "khor-vael-rpg",
+      "khor-vael-ui-all-set",
+      "blender-pipeline",
+      "engine-data",
+      "scripts",
+      "Templates",
+      "gemini-scribe",
+      "skills",
+      "raw"
+    ],
+    "excluded_files": [
+      "AGENTS.md",
+      "CLAUDE.md",
+      "index.md",
+      "log.md",
+      "UI_DESIGN_SYSTEM.md",
+      "Welcome.md"
+    ]
+  },
+  "storage": {
+    "db_path": "data/studio.db",
+    "drafts_dir": "data/drafts",
+    "backups_dir": "data/backups",
+    "exports_dir": "data/exports"
+  },
+  "defaults": {
+    "ui_language": "en",
+    "narrative_language": "en",
+    "ai_default_classification": "DRAFT",
+    "require_approval_for_vault_writes": true
+  }
+}

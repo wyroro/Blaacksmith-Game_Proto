@@ -1,0 +1,217 @@
+/* ============================================================================
+   KHOR-VAEL — LIGHTWEIGHT SEAMLESS ARTISAN WORKBENCH THEME
+   Warm Smoked-Oak & Forged Bronze · Pure Frameless PNG Items · Zero GPU Bloat
+   ============================================================================ */
+:root {
+  --poe-obsidian: #120d0a;
+  --poe-slate: #1b140f;
+  --poe-parchment: #f3e5cc;
+  --poe-muted: #c2b097;
+  --poe-bronze: #c69653;
+  --poe-gold: #f2cf83;
+  --poe-unique: #e67e35;
+  --poe-magic: #8ca4ff;
+  --poe-crimson: #cf4640;
+  --poe-arcane: #3cc2cc;
+  --poe-font-display: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --poe-font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Global accessible focus ring distinct from hover (game-ui-ux Rule #5) */
+button:focus-visible,
+[role="tab"]:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #f2cf83 !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(18, 13, 10, 0.9) !important;
+}
+
+/* Seamless Flush-Left Warm Dark-Oak Workbench Surface */
+.kv-workbench-drawer {
+  background: linear-gradient(
+    90deg,
+    rgba(20, 14, 10, 0.96) 0%,
+    rgba(24, 17, 12, 0.92) 86%,
+    rgba(24, 17, 12, 0.84) 100%
+  );
+  border-right: 1px solid rgba(198, 150, 83, 0.42);
+  box-shadow: 16px 0 42px rgba(6, 4, 2, 0.72);
+}
+
+/* Clean Standalone Panel (used for Modals, Quests & Floating Stage Cards — lightweight!) */
+.poe-stone-panel {
+  position: relative;
+  background-color: rgba(21, 15, 11, 0.94);
+  background-image: linear-gradient(180deg, rgba(34, 24, 17, 0.9) 0%, rgba(17, 12, 9, 0.96) 100%);
+  border: 1px solid rgba(186, 141, 78, 0.48);
+  box-shadow:
+    0 14px 36px rgba(6, 4, 2, 0.78),
+    inset 0 1px 0 rgba(242, 207, 131, 0.14);
+  color: var(--poe-parchment);
+}
+
+/* Seamless mode when a RuneterraPanel is embedded inside the unified Left Workbench Drawer */
+.kv-workbench-drawer .poe-stone-panel {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.poe-stone-panel[data-accent="amber"] {
+  border-color: rgba(230, 126, 53, 0.58);
+}
+
+.poe-stone-panel[data-accent="teal"] {
+  border-color: rgba(60, 194, 204, 0.55);
+}
+
+.poe-stone-panel[data-accent="danger"] {
+  border-color: rgba(207, 70, 64, 0.65);
+}
+
+/* Pure Frameless Floating Item Tile (ZERO square box frames around items!) */
+.kv-pure-item {
+  position: relative;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  transition: transform 140ms ease, background-color 140ms ease;
+}
+
+.kv-pure-item:hover:not([data-locked="true"]) {
+  transform: translateY(-2px);
+  background: radial-gradient(circle at 50% 42%, rgba(218, 165, 86, 0.16) 0%, rgba(28, 19, 13, 0.35) 75%, transparent 100%);
+}
+
+.kv-pure-item[data-selected="true"] {
+  background: radial-gradient(circle at 50% 42%, rgba(230, 126, 53, 0.24) 0%, rgba(36, 24, 15, 0.55) 78%, transparent 100%);
+  box-shadow: inset 0 -2px 0 #f2cf83;
+}
+
+/* Hammered Metal Buttons (Lightweight Painted PNG / Gradient) */
+.poe-btn {
+  position: relative;
+  font-family: var(--poe-font-display);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(10, 6, 3, 0.9);
+  transition: filter 120ms ease, transform 90ms ease;
+  border-style: solid;
+}
+
+.poe-btn:hover:not(:disabled) {
+  filter: brightness(1.14);
+}
+
+.poe-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Tactile Embossed Rivet Accents on Secondary RPG Buttons */
+.poe-rivet-btn::before,
+.poe-rivet-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 3px;
+  height: 3px;
+  border-radius: 9999px;
+  transform: translateY(-50%);
+  background: rgba(246, 223, 170, 0.55);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+}
+
+.poe-rivet-btn::before { left: 4px; }
+.poe-rivet-btn::after { right: 4px; }
+
+.poe-btn-gold {
+  background: linear-gradient(180deg, #b5843c 0%, #7d5421 55%, #5b3b15 100%);
+  border-width: 1px;
+  border-color: #f3d68c #8a622a #4d3110 #c69653;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 200, 0.35), 0 3px 8px rgba(6, 4, 2, 0.65);
+  color: #fff8e8;
+}
+
+.poe-btn-crimson {
+  background: linear-gradient(180deg, #8e2825 0%, #5b1514 100%);
+  border-width: 1px;
+  border-color: #e06b65 #6e1c1a #3d0c0b #b03a35;
+  color: #ffecea;
+}
+
+.poe-btn-iron {
+  background: linear-gradient(180deg, rgba(48, 35, 25, 0.85) 0%, rgba(24, 17, 13, 0.94) 100%);
+  border-width: 1px;
+  border-color: #7c5f3a #443322 #2e2217 #694f30;
+  color: #efe1c6;
+}
+
+.poe-btn-teal {
+  background: linear-gradient(180deg, rgba(34, 96, 104, 0.85) 0%, rgba(15, 42, 47, 0.95) 100%);
+  border-width: 1px;
+  border-color: #4eb8c2 #22666e #153f45 #4099a3;
+  color: #dcfcfd;
+}
+
+/* Sleek Lightweight Top/Bottom Floating Timber Ribbon */
+.poe-dock-frame {
+  background: linear-gradient(180deg, rgba(28, 20, 14, 0.9) 0%, rgba(16, 11, 8, 0.94) 100%);
+  border: 1px solid rgba(186, 141, 78, 0.45);
+  box-shadow: 0 8px 24px rgba(6, 4, 2, 0.72), inset 0 1px 0 rgba(242, 207, 131, 0.14);
+}
+
+/* Clean Underline Tabs (Zero Heavy Box Tabs) */
+.poe-stash-tab {
+  font-family: var(--poe-font-display);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: #a8967c;
+  transition: color 120ms ease, border-color 120ms ease;
+}
+
+.poe-stash-tab:hover:not(:disabled) {
+  color: #f3e5cc;
+}
+
+.poe-stash-tab[aria-selected="true"] {
+  border-bottom-color: #f2cf83;
+  color: #fff2cf;
+}
+
+/* Subtle Bronze Hairline Divider */
+.poe-iron-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(186, 141, 78, 0.45) 20%,
+    rgba(242, 207, 131, 0.75) 50%,
+    rgba(186, 141, 78, 0.45) 80%,
+    transparent 100%
+  );
+}
+
+/* Warm Smoked-Oak Scrollbars */
+.poe-scroll::-webkit-scrollbar,
+.rt-scroll::-webkit-scrollbar,
+.kv-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.poe-scroll::-webkit-scrollbar-track,
+.rt-scroll::-webkit-scrollbar-track,
+.kv-scroll::-webkit-scrollbar-track {
+  background: rgba(16, 11, 8, 0.5);
+}
+
+.poe-scroll::-webkit-scrollbar-thumb,
+.rt-scroll::-webkit-scrollbar-thumb,
+.kv-scroll::-webkit-scrollbar-thumb {
+  background: rgba(166, 122, 66, 0.65);
+}
